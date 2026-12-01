@@ -615,9 +615,10 @@
   <channel site="directv.com" site_id="13037afa-9397-4f2a-b015-069621319ced" lang="en" xmltv_id="S3380">NBC News Now</channel>
   <channel site="tvinsider.com" site_id="nbc-news-now" lang="en" xmltv_id="S3381">NBC News Now</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/us#5df97894467dfa00091c873c" lang="en" xmltv_id="S3382">NBC News NOW</channel>
-  <channel site="i.mjh.nz" site_id="PlutoTV/us#63d025db4e83e700086eaa96" lang="en" xmltv_id="S3612">LiveNOW from FOX</channel>
-  <channel site="pluto.tv" site_id="63d025db4e83e700086eaa96" lang="en" xmltv_id="S3613">LiveNOW from FOX</channel>
-  <channel site="plex.tv" site_id="6377ea0e13bb6b1757e14695" lang="en" xmltv_id="S3614">LiveNOW from FOX</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#63d025db4e83e700086eaa96" lang="en" xmltv_id="S3611">LiveNOW from FOX</channel>
+  <channel site="pluto.tv" site_id="63d025db4e83e700086eaa96" lang="en" xmltv_id="S3612">LiveNOW from FOX</channel>
+  <channel site="plex.tv" site_id="6377ea0e13bb6b1757e14695" lang="en" xmltv_id="S3613">LiveNOW from FOX</channel>
+  <channel site="xumo.tv" site_id="0#99991635" lang="en" xmltv_id="S3614">LiveNOW from FOX</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#US25000063S" lang="en" xmltv_id="S3755">CW Gold</channel>
   <channel site="plex.tv" site_id="66635e41ca7b22f4c3a2d741" lang="en" xmltv_id="S3756">CW Gold</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#US25000075Y" lang="en" xmltv_id="S3758">CW FOREVER</channel>
