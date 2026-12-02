@@ -1,4 +1,4 @@
-Last run: 2026-11-30 10:03 UTC
-ontvtonight market time fixes (hours): 347 markets, -1h x1, +1h x203, +2h x38, +3h x94, +4h x6, +5h x4, +6h x1
-guide channels with data: 1944/1954, programmes: 188226
-no data today (10): US Karaoke (ST); USA (STIRR) Choppertown (D); USA Bonappetit; USA Chicago Sports Network Plus (CHSN); USA Joel Osteen Network; USA MLB Strike Zone; USA Ride TV; USA Root Sports Northwest Plus; USA Spectrum News 1 Kentucky; USA Stellar
+Last run: 2026-12-02 11:02 UTC
+ontvtonight market time fixes (hours): 347 markets, -1h x1, +1h x202, +2h x38, +3h x95, +4h x5, +5h x5, +6h x1
+guide channels with data: 1945/1954, programmes: 187672
+no data today (9): US Karaoke (ST); USA (STIRR) Choppertown (D); USA Bonappetit; USA Joel Osteen Network; USA MLB Strike Zone; USA Ride TV; USA Root Sports Northwest Plus; USA Spectrum News 1 Kentucky; USA Stellar
