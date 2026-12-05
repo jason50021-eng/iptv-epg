@@ -1,11 +1,11 @@
-# Guide report, 2026-12-04 09:53 UTC
+# Guide report, 2026-12-05 09:31 UTC
 
 US channels (not counting game channels): 2580. With listings tonight: 2282.
-Since last night: 1 lost their listings, 0 gained listings.
+Since last night: 0 lost their listings, 0 gained listings.
 
-## Lost listings since last night (1)
+## Lost listings since last night (0)
 
-- USA Chicago Sports Network Plus (CHSN)
+- none
 
 ## New channels with no listings (0)
 
