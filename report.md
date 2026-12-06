@@ -1,4 +1,4 @@
-# Guide report, 2026-12-05 09:31 UTC
+# Guide report, 2026-12-06 09:25 UTC
 
 US channels (not counting game channels): 2580. With listings tonight: 2282.
 Since last night: 0 lost their listings, 0 gained listings.
