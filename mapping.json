@@ -8631,7 +8631,7 @@
   ]
  },
  {
-  "id": "epix2.jm",
+  "id": "mgmhits.us",
   "name": "USA EPIX2",
   "shift": 0,
   "src": [
@@ -8768,7 +8768,7 @@
   ]
  },
  {
-  "id": "epix-hits-uhd.jm",
+  "id": "mgmmarquee.us",
   "name": "USA Epix Hits UHD",
   "shift": 0,
   "src": [
@@ -11960,28 +11960,6 @@
    "S0472",
    "S0473",
    "S0474"
-  ]
- },
- {
-  "id": "mgm-hits.jm",
-  "name": "USA MGM+ HITS",
-  "shift": 0,
-  "src": [
-   "S0189",
-   "S0190",
-   "S0191",
-   "S0192"
-  ]
- },
- {
-  "id": "mgm-marquee.jm",
-  "name": "USA MGM+ Marquee",
-  "shift": 0,
-  "src": [
-   "S0193",
-   "S0194",
-   "S0195",
-   "S0196"
   ]
  },
  {

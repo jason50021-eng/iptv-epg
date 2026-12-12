@@ -77,10 +77,10 @@
   <channel site="directv.com" site_id="8f79eb33-17b6-4c95-a687-f9823230e6d5" lang="en" xmltv_id="S0184">MGM+</channel>
   <channel site="tvguide.com" site_id="9200006851" lang="en" xmltv_id="S0187">MGM+ Drive-In</channel>
   <channel site="tvinsider.com" site_id="mgm-plus-drive-in" lang="en" xmltv_id="S0188">MGM+ Drive-In</channel>
-  <channel site="tvguide.com" site_id="9233013634" lang="en" xmltv_id="S0191">MGM+ Hits HD</channel>
-  <channel site="directv.com" site_id="94e444e1-e188-46a0-b5d4-913a3945fa7a" lang="en" xmltv_id="S0192">MGM+ HITS</channel>
-  <channel site="tvguide.com" site_id="9200020594" lang="en" xmltv_id="S0195">MGM+ Marquee HD</channel>
-  <channel site="directv.com" site_id="811a9bcb-279f-4362-8a9b-2845fe3eb636" lang="en" xmltv_id="S0196">MGM+ MARQUEE</channel>
+  <channel site="tvguide.com" site_id="9200020594" lang="en" xmltv_id="S0191">MGM+ Marquee HD</channel>
+  <channel site="directv.com" site_id="811a9bcb-279f-4362-8a9b-2845fe3eb636" lang="en" xmltv_id="S0192">MGM+ MARQUEE</channel>
+  <channel site="tvguide.com" site_id="9233013634" lang="en" xmltv_id="S0195">MGM+ Hits HD</channel>
+  <channel site="directv.com" site_id="94e444e1-e188-46a0-b5d4-913a3945fa7a" lang="en" xmltv_id="S0196">MGM+ HITS</channel>
   <channel site="tvguide.com" site_id="9200006932" lang="en" xmltv_id="S0198">FX</channel>
   <channel site="directv.com" site_id="d7088b74-3db2-4672-825e-6c7cb8ff41ec" lang="en" xmltv_id="S0202">FX Movie Channel HD</channel>
   <channel site="directv.com" site_id="51cfd7f4-0f6e-4c9b-b2ec-646afb3f7d93" lang="en" xmltv_id="S0205">HBO Hits HD East</channel>

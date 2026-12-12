@@ -941,43 +941,43 @@
 ],
 "S0189": [
 "tvpassport.com",
-"mgm-hits-hd--east/11615",
-"MGM+ Hits HD - East"
-],
-"S0190": [
-"epgshare01.online",
-"US2#MGM+.Hits.HD.us2",
-"MGM+ Hits HD"
-],
-"S0191": [
-"tvguide.com",
-"9233013634",
-"MGM+ Hits HD"
-],
-"S0192": [
-"directv.com",
-"94e444e1-e188-46a0-b5d4-913a3945fa7a",
-"MGM+ HITS"
-],
-"S0193": [
-"tvpassport.com",
 "mgm-marquee-hd/11616",
 "MGM+ Marquee HD"
 ],
-"S0194": [
+"S0190": [
 "epgshare01.online",
 "US2#MGM+.Marquee.HD.us2",
 "MGM+ Marquee HD"
 ],
-"S0195": [
+"S0191": [
 "tvguide.com",
 "9200020594",
 "MGM+ Marquee HD"
 ],
-"S0196": [
+"S0192": [
 "directv.com",
 "811a9bcb-279f-4362-8a9b-2845fe3eb636",
 "MGM+ MARQUEE"
+],
+"S0193": [
+"tvpassport.com",
+"mgm-hits-hd--east/11615",
+"MGM+ Hits HD - East"
+],
+"S0194": [
+"epgshare01.online",
+"US2#MGM+.Hits.HD.us2",
+"MGM+ Hits HD"
+],
+"S0195": [
+"tvguide.com",
+"9233013634",
+"MGM+ Hits HD"
+],
+"S0196": [
+"directv.com",
+"94e444e1-e188-46a0-b5d4-913a3945fa7a",
+"MGM+ HITS"
 ],
 "S0197": [
 "tvpassport.com",

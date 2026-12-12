@@ -35,8 +35,8 @@
   <channel site="epgshare01.online" site_id="US2#Cinemax.HD.(Pacific).us2" lang="en" xmltv_id="S0179">Cinemax HD (Pacific)</channel>
   <channel site="epgshare01.online" site_id="US2#MGM+.HD.us2" lang="en" xmltv_id="S0182">MGM+ HD</channel>
   <channel site="epgshare01.online" site_id="US2#MGM+.Drive-In.us2" lang="en" xmltv_id="S0186">MGM+ Drive-In</channel>
-  <channel site="epgshare01.online" site_id="US2#MGM+.Hits.HD.us2" lang="en" xmltv_id="S0190">MGM+ Hits HD</channel>
-  <channel site="epgshare01.online" site_id="US2#MGM+.Marquee.HD.us2" lang="en" xmltv_id="S0194">MGM+ Marquee HD</channel>
+  <channel site="epgshare01.online" site_id="US2#MGM+.Marquee.HD.us2" lang="en" xmltv_id="S0190">MGM+ Marquee HD</channel>
+  <channel site="epgshare01.online" site_id="US2#MGM+.Hits.HD.us2" lang="en" xmltv_id="S0194">MGM+ Hits HD</channel>
   <channel site="epgshare01.online" site_id="US2#FX.Movie.Channel.HD.us2" lang="en" xmltv_id="S0201">FX Movie Channel HD</channel>
   <channel site="epgshare01.online" site_id="US2#HBO.Hits.us2" lang="en" xmltv_id="S0206">HBO Hits</channel>
   <channel site="epgshare01.online" site_id="US2#HBO.Comedy.HD.us2" lang="en" xmltv_id="S0209">HBO Comedy HD</channel>
