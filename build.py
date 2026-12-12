@@ -122,42 +122,30 @@ def calibrate_lineups(mapping, progs, index):
     return shifts
 
 
-# Channels whose listings come out exactly one day late from ontvtonight and/or tvguide.com (found Dec 12 2026:
-# the guide showed tomorrow's schedule today; checked against TV Insider, ontvtonight's own page and the screen).
-# Keyed by our guide id (mapping.json "id").
+# Channels whose listings come out exactly one day late (found Dec 12 2026: the guide showed tomorrow's schedule
+# today; checked against TV Insider, ontvtonight's own page and the screen). Keyed by our guide id (mapping.json "id").
+# All of the channel's sources move back 24 hours; pick_source then takes the one that covers furthest ahead, which is
+# a late source after its fix (a source that was already right ends a day early after the move, so it loses).
 DAY_LATE_CHANNELS = {
-    'showtimeshowcase.us',        # USA Showtime Showcase* (sources: ontvtonight, tvguide.com; both late)
+    'showtimeshowcase.us',        # USA Showtime Showcase*
     'independentfilmchannel.us',  # USA IFC
 }
-DAY_LATE_SITES = ('ontvtonight.com', 'tvguide.com')
 
 
 def fix_day_late(mapping, progs, index):
-    """Move the listed channels' ontvtonight / tvguide.com listings back 24 hours. When the channel also has a
-    source from another site (tvpassport, directv, epgshare, tvinsider...), only move a source if the moved listings
-    line up with those better than the unmoved ones, so the fix switches itself off if the site fixes its bug.
-    With no other site to compare against, the move is always made (verified by hand)."""
     fixed, done = [], set()
     for m in mapping:
         if m['id'] not in DAY_LATE_CHANNELS:
             continue
-        suspects = [k for k in m['src'] if (index.get(k) or [''])[0] in DAY_LATE_SITES and progs.get(k)]
-        trusted = [k for k in m['src'] if (index.get(k) or [''])[0] not in DAY_LATE_SITES and progs.get(k)]
-        ref = {(e.findtext('title'), e.get('start')[:12]) for o in trusted for e in progs[o]}
-        for k in suspects:
-            if k in done:
+        for k in m['src']:
+            if k in done or not progs.get(k):
                 continue
-            if ref:
-                hits = {h: sum((e.findtext('title'), shift_time(e.get('start'), h)[:12]) in ref for e in progs[k])
-                        for h in (0, -1440)}
-                if hits[-1440] <= hits[0]:
-                    continue
             done.add(k)
             for e in progs[k]:
                 e.set('start', shift_time(e.get('start'), -1440))
                 if e.get('stop'):
                     e.set('stop', shift_time(e.get('stop'), -1440))
-            fixed.append(f"{m['name']} ({index[k][0]})")
+            fixed.append(f"{m['name']} ({(index.get(k) or ['?'])[0]})")
     return fixed
 
 

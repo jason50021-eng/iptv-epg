@@ -279,6 +279,10 @@ MANUAL = [
     (r'^wgn 9 chicago$', r'^wgn chicago \(local\)$|^wgn local chicago$'),  # not "WGN America" (defunct)
     # Provider's "USA Paramount West" stream actually carries Showtime West (checked Nov 20 2026: Se7en on both)
     (r'^paramount west$', r'^paramount\+ with showtime'),
+    # Provider swapped the old EPIX names (checked Dec 12 2026 3:41-3:54 PM CT): "EPIX Hits LHD" and "Epix Hits UHD"
+    # played Much Ado About Nothing (MGM+ Marquee), "EPIX2" played Dinner for Schmucks (MGM+ Hits).
+    (r'^epix hits (lhd|uhd)$', r'^mgm\+ marquee'),
+    (r'^epix ?2$', r'^mgm\+ hits'),
 ]
 def _srcname(s):
     n = html.unescape(html.unescape(s['name'])).lower().strip()

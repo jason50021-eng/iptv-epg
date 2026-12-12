@@ -3,6 +3,24 @@
 Each change lists what it does, what we expected, and how to undo it.
 Restore points are git branches; see "Safety and rollback" in CLAUDE.md.
 
+## 2026-12-12 (4:15 PM CT): IFC day-late fix finished, EPIX channels un-swapped
+Restore point before this change: `restore-code-2026-12-12-1606` / `restore-guide-2026-12-12-1606`
+(Showcase fixed, IFC still a day late). The one before all of today's changes: `restore-code-2026-12-12-1536`.
+Why (IFC): the 4:05 PM build fixed Showcase but not IFC ("one-day-late fixes: 2", both Showcase), because IFC's other
+sources (directv/epgshare) also come out a day late, so the comparison saw nothing to fix.
+What changed (build.py fix_day_late): for channels in DAY_LATE_CHANNELS, every source moves back 24 hours, with no
+comparison. pick_source then takes the source covering furthest ahead, which is a fixed late source (a source that
+was already right ends a day early after the move and loses).
+Why (EPIX): on screen Dec 12 3:41-3:54 PM CT, "USA EPIX Hits LHD" (14) and "USA Epix Hits UHD" (15) played Much Ado
+About Nothing, which was on MGM+ Marquee; "USA EPIX2" (16) played Dinner for Schmucks, which was on MGM+ Hits (and on
+"USA MGM+ HITS" 72, the control). The provider's own guide ids agree: Epix Hits UHD = mgmmarquee.us, EPIX2 = mgmhits.us.
+What changed (matching/match.py MANUAL): EPIX Hits LHD/UHD get MGM+ Marquee listings, EPIX2 gets MGM+ Hits listings.
+Local matching test: only these EPIX/MGM+ entries change. Channels 72/73 (MGM+ HITS / MGM+ Marquee) now share
+the guide entry with 16/15 through the provider ids; their listings stay the same. 1918 -> 1916 entries (two merged).
+Expected: IFC, 14, 15 and 16 match what is on screen after the rebuild and TiviMate's next guide update.
+Watch: if the provider fixes the EPIX streams, remove the two EPIX MANUAL lines and log it here.
+To undo: `git revert` this commit on main, then run "Build TV guide" (or push restore-guide-2026-12-12-1606 to `guide`).
+
 ## 2026-12-12: Showtime Showcase and IFC listings were one day late
 Restore point before this change: `restore-code-2026-12-12-1536` / `restore-guide-2026-12-12-1536`.
 Why: Jason saw "Old School" listed on Showtime Showcase while a Christmas movie played. Both channels' guides showed

@@ -82,9 +82,12 @@ TiviMate guide URL: https://raw.githubusercontent.com/jason50021-eng/iptv-epg/gu
 - To undo a bad code change: `git revert` the commit on main and rerun the build.
 - One-day-late bug (Dec 12 2026): for some channels ontvtonight and tvguide.com grabs come out 24h late and then win
   pick_source as the "furthest ahead". build.py DAY_LATE_CHANNELS lists them by guide id; fix_day_late moves those
-  sites' listings back 24h (checked against other sites when present). The build log prints "one-day-late fixes".
+  sources back 24h (no check: other sites can be late too; pick_source keeps the one covering furthest ahead). The build log prints "one-day-late fixes".
   Add a guide id there if another channel shows tomorrow's schedule today.
-- Restore point before that fix: `restore-code-2026-12-12-1536` / `restore-guide-2026-12-12-1536`.
+- Restore points Dec 12 2026: `restore-*-2026-12-12-1536` (before all that day's changes) and `restore-*-2026-12-12-1606`
+  (before the IFC finish and the EPIX swap).
+- Known provider oddity (Dec 12 2026): "EPIX Hits LHD"/"Epix Hits UHD" stream MGM+ Marquee and "EPIX2" streams MGM+ Hits;
+  MANUAL in match.py follows the streams. If the provider fixes them, remove those lines and log it.
 - Never weaken the publish guard in build.py or the 10% guard in the match job.
 - Known provider oddity (Nov 20 2026): "USA Paramount West" streams Showtime West, so MANUAL in match.py gives it Showtime
   West listings. Sunday check: compare what that channel plays (via Jason's reports) or whether its provider name/ID changed;
