@@ -11,9 +11,13 @@ on Showcase today, and Stripes / Spaceballs / Uncle Buck on IFC, but our guide h
 3:30 PM CT: IFC played Uncle Buck (guide said Stripes); Showtime Extreme matched (control). Cause: the ontvtonight grab
 for these two channels comes out exactly 24 hours late (each day's page starts with the previous night's 11 PM show and
 everything after it gets the next day's date). Being a day ahead made it look like the "furthest ahead" source, so it won.
-What changed (build.py, ONTV_DAY_LATE + fix_day_late): ontvtonight listings for these two channels move back 24 hours
-before the source is picked. If the channel has another source with data, the move only happens when it lines up
-better with that source, so it switches itself off if ontvtonight fixes the bug. Nothing else changes.
+What changed (build.py, DAY_LATE_CHANNELS + fix_day_late): for these two channels, ontvtonight and tvguide.com
+listings move back 24 hours before the source is picked. If the channel has a source from another site (directv,
+epgshare...), a listing source is only moved when that lines up better, so it switches itself off if the sites fix
+the bug. Showcase has no other site, so its move is always made. Nothing else changes.
+Follow-up the same day (4:05 PM CT): the first version only moved ontvtonight and checked it against tvguide.com,
+but tvguide.com turned out to be a day late too, so the check blocked the fix (build log: "0 fixes") and Showcase
+lost today's listings. Second version above treats both sites as suspect and checks only against other sites.
 Expected: Showcase and IFC match what is on screen after the rebuild and TiviMate's next guide update. All other
 channels unchanged. A read-only check of the ~91 channels that do not use tvpassport follows, to see if others need it.
 To undo: `git revert` this commit on main, then run "Build TV guide" (or push restore-guide-2026-12-12-1536 to `guide`).
