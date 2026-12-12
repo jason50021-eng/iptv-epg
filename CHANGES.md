@@ -3,6 +3,21 @@
 Each change lists what it does, what we expected, and how to undo it.
 Restore points are git branches; see "Safety and rollback" in CLAUDE.md.
 
+## 2026-12-12: Showtime Showcase and IFC listings were one day late
+Restore point before this change: `restore-code-2026-12-12-1536` / `restore-guide-2026-12-12-1536`.
+Why: Jason saw "Old School" listed on Showtime Showcase while a Christmas movie played. Both channels' guides showed
+tomorrow's schedule today: TV Insider and ontvtonight's own page list Total Recall / Office Christmas Party / Guns Up
+on Showcase today, and Stripes / Spaceballs / Uncle Buck on IFC, but our guide had those on Dec 13. On screen Dec 12
+3:30 PM CT: IFC played Uncle Buck (guide said Stripes); Showtime Extreme matched (control). Cause: the ontvtonight grab
+for these two channels comes out exactly 24 hours late (each day's page starts with the previous night's 11 PM show and
+everything after it gets the next day's date). Being a day ahead made it look like the "furthest ahead" source, so it won.
+What changed (build.py, ONTV_DAY_LATE + fix_day_late): ontvtonight listings for these two channels move back 24 hours
+before the source is picked. If the channel has another source with data, the move only happens when it lines up
+better with that source, so it switches itself off if ontvtonight fixes the bug. Nothing else changes.
+Expected: Showcase and IFC match what is on screen after the rebuild and TiviMate's next guide update. All other
+channels unchanged. A read-only check of the ~91 channels that do not use tvpassport follows, to see if others need it.
+To undo: `git revert` this commit on main, then run "Build TV guide" (or push restore-guide-2026-12-12-1536 to `guide`).
+
 ## 2026-11-08: WGN 9 Chicago (weekly check)
 Why: "USA WGN 9 CHICAGO" was matched to the old WGN America listing, which no longer has shows, so it was blank.
 What changed (matching/match.py MANUAL): it now matches tvpassport's "WGN Chicago (LOCAL)". Nothing else changes

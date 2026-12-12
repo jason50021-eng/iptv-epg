@@ -122,11 +122,48 @@ def calibrate_lineups(mapping, progs, index):
     return shifts
 
 
+# ontvtonight channels whose grab comes out exactly one day late (Dec 12 2026: the page for a date starts with the
+# previous night's 11 PM show, and the grabber dates everything after it one day ahead). Checked against TV Insider
+# and what was on screen. Each entry: ontvtonight site_id.
+ONTV_DAY_LATE = {
+    'us#69032257/showtime-showcase-hdtv-east',  # USA Showtime Showcase*
+    'us#69022998/ifc-east',                     # USA IFC
+}
+
+
+def fix_day_late(mapping, progs, index):
+    """Move the listed ontvtonight channels back 24 hours. When the channel has another source with data, only do it
+    if the moved listings line up with that source better than the unmoved ones (so this undoes itself if ontvtonight
+    fixes the bug)."""
+    fixed, done = [], set()
+    for m in mapping:
+        for k in m['src']:
+            site, site_id = (index.get(k) or ['', ''])[:2]
+            if site != 'ontvtonight.com' or site_id not in ONTV_DAY_LATE or not progs.get(k) or k in done:
+                continue
+            done.add(k)
+            others = [o for o in m['src'] if o != k and progs.get(o)]
+            if others:
+                ref = {(e.findtext('title'), e.get('start')[:12]) for o in others for e in progs[o]}
+                hits = {h: sum((e.findtext('title'), shift_time(e.get('start'), h)[:12]) in ref for e in progs[k])
+                        for h in (0, -1440)}
+                if hits[-1440] <= hits[0]:
+                    continue
+            for e in progs[k]:
+                e.set('start', shift_time(e.get('start'), -1440))
+                if e.get('stop'):
+                    e.set('stop', shift_time(e.get('stop'), -1440))
+            fixed.append(m['name'])
+    return fixed
+
+
 def main(out, raws):
     mapping = json.load(open(os.path.join(HERE, 'mapping.json'), encoding='utf-8'))
     progs = load_programmes(raws)
     idx_path = os.path.join(HERE, 'sources', 'index.json')
     index = json.load(open(idx_path, encoding='utf-8')) if os.path.exists(idx_path) else {}
+    fixed = fix_day_late(mapping, progs, index)
+    print(f'ontvtonight one-day-late fixes: {len(fixed)} ({"; ".join(fixed) or "none"})')
     shifts = calibrate_lineups(mapping, progs, index)
     print(f'ontvtonight market time fixes (hours): {len(shifts)} markets, '
           + ', '.join(f'{h:+d}h x{list(shifts.values()).count(h)}' for h in sorted(set(shifts.values()))))
