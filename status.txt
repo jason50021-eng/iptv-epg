@@ -1,5 +1,5 @@
-Last run: 2026-12-12 22:06 UTC
-one-day-late fixes: 2 (USA Showtime Showcase* (ontvtonight.com); USA Showtime Showcase* (tvguide.com))
-ontvtonight market time fixes (hours): 345 markets, -1h x1, +1h x200, +2h x36, +3h x95, +4h x5, +5h x6, +6h x2
-guide channels with data: 1946/1954, programmes: 152756
+Last run: 2026-12-13 00:29 UTC
+one-day-late fixes: 6 (USA IFC (ontvtonight.com); USA IFC (epgshare01.online); USA IFC (directv.com); USA IFC (tvguide.com); USA Showtime Showcase* (ontvtonight.com); USA Showtime Showcase* (tvguide.com))
+ontvtonight market time fixes (hours): 150 markets, -1h x7, +1h x78, +2h x14, +3h x37, +4h x3, +5h x1, +6h x10
+guide channels with data: 1944/1952, programmes: 186364
 no data today (8): US Karaoke (ST); USA (STIRR) Choppertown (D); USA Bonappetit; USA Joel Osteen Network; USA MLB Strike Zone; USA Ride TV; USA Root Sports Northwest Plus; USA Spectrum News 1 Kentucky
