@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>
   <channel site="epgshare01.online" site_id="DISTROTV1#CGTN.distro" lang="en" xmltv_id="S0030">CGTN</channel>
-  <channel site="epgshare01.online" site_id="DISTROTV1#Gusto.TV.distro" lang="en" xmltv_id="S0901">Gusto TV</channel>
-  <channel site="epgshare01.online" site_id="DISTROTV1#Karaoke.distro" lang="en" xmltv_id="S1381">Karaoke</channel>
-  <channel site="epgshare01.online" site_id="DISTROTV1#World.Poker.Tour.distro" lang="en" xmltv_id="S3874">World Poker Tour</channel>
+  <channel site="epgshare01.online" site_id="DISTROTV1#Gusto.TV.distro" lang="en" xmltv_id="S0900">Gusto TV</channel>
+  <channel site="epgshare01.online" site_id="DISTROTV1#Karaoke.distro" lang="en" xmltv_id="S1380">Karaoke</channel>
+  <channel site="epgshare01.online" site_id="DISTROTV1#World.Poker.Tour.distro" lang="en" xmltv_id="S3873">World Poker Tour</channel>
 </channels>

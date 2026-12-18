@@ -44,263 +44,263 @@
   <channel site="epgshare01.online" site_id="US2#HBO.Drama.us2" lang="en" xmltv_id="S0217">HBO Drama</channel>
   <channel site="epgshare01.online" site_id="US2#HBO.(Pacific).us2" lang="en" xmltv_id="S0221">HBO (Pacific)</channel>
   <channel site="epgshare01.online" site_id="US2#HBO.Zone.HD.us2" lang="en" xmltv_id="S0223">HBO Zone HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Showtime.2.HD.us2" lang="en" xmltv_id="S0228">Showtime 2 HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Paramount+.with.Showtime.HD.us2" lang="en" xmltv_id="S0232">Paramount+ with Showtime HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Showtime.Extreme.HD.us2" lang="en" xmltv_id="S0236">Showtime Extreme HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Showtime.Familyzone.HD.us2" lang="en" xmltv_id="S0240">Showtime Familyzone HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Showtime.Next.HD.us2" lang="en" xmltv_id="S0244">Showtime Next HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Paramount+.with.Showtime.HD.(Pacific).us2" lang="en" xmltv_id="S0250">Paramount+ with Showtime HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#Showtime.Women.HD.us2" lang="en" xmltv_id="S0254">Showtime Women HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Sony.Movie.Channel.HD.us2" lang="en" xmltv_id="S0256">Sony Movie Channel HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Starz.Cinema.HD.us2" lang="en" xmltv_id="S0259">Starz Cinema HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Starz.Comedy.HD.us2" lang="en" xmltv_id="S0263">Starz Comedy HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Starz.HD.us2" lang="en" xmltv_id="S0267">Starz HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Starz.Encore.Action.HD.us2" lang="en" xmltv_id="S0271">Starz Encore Action HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Starz.Encore.Black.us2" lang="en" xmltv_id="S0275">Starz Encore Black</channel>
-  <channel site="epgshare01.online" site_id="US2#Starz.Encore.Classic.us2" lang="en" xmltv_id="S0279">Starz Encore Classic</channel>
-  <channel site="epgshare01.online" site_id="US2#Starz.Encore.HD.us2" lang="en" xmltv_id="S0283">Starz Encore HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Starz.Edge.HD.us2" lang="en" xmltv_id="S0287">Starz Edge HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Starz.Encore.Family.SD.us2" lang="en" xmltv_id="S0291">Starz Encore Family SD</channel>
-  <channel site="epgshare01.online" site_id="US2#Starz.Encore.Suspense.us2" lang="en" xmltv_id="S0295">Starz Encore Suspense</channel>
-  <channel site="epgshare01.online" site_id="US2#Starz.Encore.(Pacific).us2" lang="en" xmltv_id="S0299">Starz Encore (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#Starz.Encore.Westerns.SD.us2" lang="en" xmltv_id="S0303">Starz Encore Westerns SD</channel>
-  <channel site="epgshare01.online" site_id="US2#Starz.in.Black.HD.us2" lang="en" xmltv_id="S0307">Starz in Black HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Starz.HD.(Pacific).us2" lang="en" xmltv_id="S0311">Starz HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#SundanceTV.HD.us2" lang="en" xmltv_id="S0315">SundanceTV HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Cinemax.Action.us2" lang="en" xmltv_id="S0322">Cinemax Action</channel>
-  <channel site="epgshare01.online" site_id="US2#SHO.x.BET.HD.us2" lang="en" xmltv_id="S0326">SHO x BET HD</channel>
-  <channel site="epgshare01.online" site_id="US2#The.Movie.Channel.HD.us2" lang="en" xmltv_id="S0329">The Movie Channel HD</channel>
-  <channel site="epgshare01.online" site_id="US2#IndiePlex.HD.us2" lang="en" xmltv_id="S0334">IndiePlex HD</channel>
-  <channel site="epgshare01.online" site_id="US2#MoviePlex.HD.us2" lang="en" xmltv_id="S0338">MoviePlex HD</channel>
-  <channel site="epgshare01.online" site_id="US2#CINEVAULT.Westerns.us2" lang="en" xmltv_id="S0352">CINEVAULT Westerns</channel>
-  <channel site="epgshare01.online" site_id="US2#AMC+.us2" lang="en" xmltv_id="S0361">AMC+</channel>
-  <channel site="epgshare01.online" site_id="US2#PixL.us2" lang="en" xmltv_id="S0364">Pix L</channel>
-  <channel site="epgshare01.online" site_id="US2#Turner.Classic.Movies.HD.us2" lang="en" xmltv_id="S0370">Turner Classic Movies HD</channel>
-  <channel site="epgshare01.online" site_id="US2#ScreenPix.Westerns.us2" lang="en" xmltv_id="S0383">ScreenPix Westerns</channel>
-  <channel site="epgshare01.online" site_id="US2#ScreenPix.us2" lang="en" xmltv_id="S0385">Screen Pix</channel>
-  <channel site="epgshare01.online" site_id="US2#ScreenPix.Action.us2" lang="en" xmltv_id="S0388">ScreenPix Action</channel>
-  <channel site="epgshare01.online" site_id="US2#ScreenPix.Voices.us2" lang="en" xmltv_id="S0390">ScreenPix Voices</channel>
-  <channel site="epgshare01.online" site_id="US2#Family.Movie.Classics.us2" lang="en" xmltv_id="S0395">Family Movie Classics</channel>
-  <channel site="epgshare01.online" site_id="US2#Movies!.us2" lang="en" xmltv_id="S0400">Movies!</channel>
-  <channel site="epgshare01.online" site_id="US2#Cinevault.Classics.us2" lang="en" xmltv_id="S0402">Cinevault Classics</channel>
-  <channel site="epgshare01.online" site_id="US2#CINEVAULT.us2" lang="en" xmltv_id="S0404">CINEVAULT</channel>
-  <channel site="epgshare01.online" site_id="US2#Filmrise.Mysteries.us2" lang="en" xmltv_id="S0417">Filmrise Mysteries</channel>
-  <channel site="epgshare01.online" site_id="US2#Universal.Action.us2" lang="en" xmltv_id="S0420">Universal Action</channel>
-  <channel site="epgshare01.online" site_id="US2#Universal.Movies.us2" lang="en" xmltv_id="S0425">Universal Movies</channel>
-  <channel site="epgshare01.online" site_id="US2#Flix.us2" lang="en" xmltv_id="S0435">Flix</channel>
-  <channel site="epgshare01.online" site_id="US2#Universal.Crime.us2" lang="en" xmltv_id="S0437">Universal Crime</channel>
-  <channel site="epgshare01.online" site_id="US2#MGM.Presents:.Westerns.us2" lang="en" xmltv_id="S0475">MGM Presents: Westerns</channel>
-  <channel site="epgshare01.online" site_id="US2#Movie.Hub.us2" lang="en" xmltv_id="S0484">Movie Hub</channel>
-  <channel site="epgshare01.online" site_id="US2#Movie.Hub.Action.us2" lang="en" xmltv_id="S0486">Movie Hub Action</channel>
-  <channel site="epgshare01.online" site_id="US2#Movie.Hub.Romance.us2" lang="en" xmltv_id="S0488">Movie Hub Romance</channel>
-  <channel site="epgshare01.online" site_id="US2#Grjngo.-.Western.Movies.us2" lang="en" xmltv_id="S0490">Grjngo - Western Movies</channel>
-  <channel site="epgshare01.online" site_id="US2#Universal.Monsters.us2" lang="en" xmltv_id="S0493">Universal Monsters</channel>
-  <channel site="epgshare01.online" site_id="US2#AMC.HD.us2" lang="en" xmltv_id="S0499">AMC HD</channel>
-  <channel site="epgshare01.online" site_id="US2#A.and.E.HD.East.us2" lang="en" xmltv_id="S0502">A and E HD East</channel>
-  <channel site="epgshare01.online" site_id="US2#AccuWeather.HD.us2" lang="en" xmltv_id="S0507">AccuWeather HD</channel>
-  <channel site="epgshare01.online" site_id="US2#American.Heroes.Channel.HD.us2" lang="en" xmltv_id="S0511">American Heroes Channel HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Animal.Planet.HD.us2" lang="en" xmltv_id="S0515">Animal Planet HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Animal.Planet.HD.(Pacific).us2" lang="en" xmltv_id="S0519">Animal Planet HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#ASPiRE.HD.us2" lang="en" xmltv_id="S0520">ASPiRE HD</channel>
-  <channel site="epgshare01.online" site_id="US2#AXS.TV.us2" lang="en" xmltv_id="S0526">AXS TV</channel>
-  <channel site="epgshare01.online" site_id="US2#BET.HD.us2" lang="en" xmltv_id="S0528">BET HD</channel>
-  <channel site="epgshare01.online" site_id="US2#BET.Her.us2" lang="en" xmltv_id="S0533">BET Her</channel>
-  <channel site="epgshare01.online" site_id="US2#BET.HD.(Pacific).us2" lang="en" xmltv_id="S0536">BET HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#Bravo.HD.us2" lang="en" xmltv_id="S0540">Bravo HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Bravo.(Pacific).us2" lang="en" xmltv_id="S0544">Bravo (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#Comedy.Central.HD.us2" lang="en" xmltv_id="S0551">Comedy Central HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Court.TV.us2" lang="en" xmltv_id="S0559">Court TV</channel>
-  <channel site="epgshare01.online" site_id="US2#COZI.TV.us2" lang="en" xmltv_id="S0563">COZI TV</channel>
-  <channel site="epgshare01.online" site_id="US2#Crime.and.Investigation.Network.HD.us2" lang="en" xmltv_id="S0568">Crime and Investigation Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Destination.America.HD.us2" lang="en" xmltv_id="S0572">Destination America HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Discovery.Channel.HD.us2" lang="en" xmltv_id="S0575">Discovery Channel HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Discovery.Family.Channel.HD.us2" lang="en" xmltv_id="S0580">Discovery Family Channel HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Discovery.Life.Channel.us2" lang="en" xmltv_id="S0584">Discovery Life Channel</channel>
-  <channel site="epgshare01.online" site_id="US2#Magnolia.Network.HD.us2" lang="en" xmltv_id="S0593">Magnolia Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Food.Network.HD.us2" lang="en" xmltv_id="S0601">Food Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Freeform.HD.us2" lang="en" xmltv_id="S0607">Freeform HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Freeform.Pacific.us2" lang="en" xmltv_id="S0611">Freeform Pacific</channel>
-  <channel site="epgshare01.online" site_id="US2#Fuse.HD.us2" lang="en" xmltv_id="S0615">Fuse HD</channel>
-  <channel site="epgshare01.online" site_id="US2#QVC.HD.us2" lang="en" xmltv_id="S0624">QVC HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Rai.Italia.us2" lang="en" xmltv_id="S0626">Rai Italia</channel>
-  <channel site="epgshare01.online" site_id="US2#RFD.TV.HD.us2" lang="en" xmltv_id="S0634">RFD TV HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Syfy.HD.us2" lang="en" xmltv_id="S0638">Syfy HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Syfy.HD.(Pacific).us2" lang="en" xmltv_id="S0642">Syfy HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#Tastemade.us2" lang="en" xmltv_id="S0643">Tastemade</channel>
-  <channel site="epgshare01.online" site_id="US2#TBS.HD.us2" lang="en" xmltv_id="S0649">TBS HD</channel>
-  <channel site="epgshare01.online" site_id="US2#The.Cowboy.Channel.us2" lang="en" xmltv_id="S0652">The Cowboy Channel</channel>
-  <channel site="epgshare01.online" site_id="US2#The.Weather.Channel.HD.us2" lang="en" xmltv_id="S0656">The Weather Channel HD</channel>
-  <channel site="epgshare01.online" site_id="US2#TLC.HD.(US).us2" lang="en" xmltv_id="S0660">TLC HD (US)</channel>
-  <channel site="epgshare01.online" site_id="US2#TLC.HD.(Pacific).us2" lang="en" xmltv_id="S0663">TLC HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#TNT.HD.us2" lang="en" xmltv_id="S0665">TNT HD</channel>
-  <channel site="epgshare01.online" site_id="US2#TNT.HD.(Pacific).us2" lang="en" xmltv_id="S0669">TNT HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#truTV.HD.us2" lang="en" xmltv_id="S0679">truTV HD</channel>
-  <channel site="epgshare01.online" site_id="US2#truTV.HD.(Pacific).us2" lang="en" xmltv_id="S0683">truTV HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#TV.ONE.HD.us2" lang="en" xmltv_id="S0686">TV ONE HD</channel>
-  <channel site="epgshare01.online" site_id="US2#TV.Land.HD.us2" lang="en" xmltv_id="S0690">TV Land HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Vice.HD.us2" lang="en" xmltv_id="S0697">Vice HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Logo.us2" lang="en" xmltv_id="S0704">Logo</channel>
-  <channel site="epgshare01.online" site_id="US2#FXX.HD.us2" lang="en" xmltv_id="S0708">FXX HD</channel>
-  <channel site="epgshare01.online" site_id="US2#FXX.HD.(Pacific).us2" lang="en" xmltv_id="S0712">FXX HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#Great.American.Family.HD.us2" lang="en" xmltv_id="S0716">Great American Family HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Game.Show.Network.HD.us2" lang="en" xmltv_id="S0720">Game Show Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Hallmark.Channel.HD.us2" lang="en" xmltv_id="S0725">Hallmark Channel HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Hallmark.Family.us2" lang="en" xmltv_id="S0729">Hallmark Family</channel>
-  <channel site="epgshare01.online" site_id="US2#Hallmark.Mystery.HD.us2" lang="en" xmltv_id="S0733">Hallmark Mystery HD</channel>
-  <channel site="epgshare01.online" site_id="US2#History.HD.us2" lang="en" xmltv_id="S0741">History HD</channel>
-  <channel site="epgshare01.online" site_id="US2#IFC.HD.us2" lang="en" xmltv_id="S0745">IFC HD</channel>
-  <channel site="epgshare01.online" site_id="US2#INSP.HD.us2" lang="en" xmltv_id="S0750">INSP HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Investigation.Discovery.HD.us2" lang="en" xmltv_id="S0754">Investigation Discovery HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Law.and.Crime.us2" lang="en" xmltv_id="S0758">Law and Crime</channel>
-  <channel site="epgshare01.online" site_id="US2#Lifetime.HD.us2" lang="en" xmltv_id="S0761">Lifetime HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Me.TV.Network.us2" lang="en" xmltv_id="S0768">Me TV Network</channel>
-  <channel site="epgshare01.online" site_id="US2#Oprah.Winfrey.Network.HD.us2" lang="en" xmltv_id="S0774">Oprah Winfrey Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Outdoor.Channel.HD.us2" lang="en" xmltv_id="S0777">Outdoor Channel HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Ovation.HD.us2" lang="en" xmltv_id="S0784">Ovation HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Paramount.Network.HD.us2" lang="en" xmltv_id="S0794">Paramount Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#CMT.HD.us2" lang="en" xmltv_id="S0804">CMT HD</channel>
-  <channel site="epgshare01.online" site_id="US2#VH1.HD.us2" lang="en" xmltv_id="S0816">VH1 HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Comedy.Central.HD.(Pacific).us2" lang="en" xmltv_id="S0823">Comedy Central HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#Shorts.TV.us2" lang="en" xmltv_id="S0828">Shorts TV</channel>
-  <channel site="epgshare01.online" site_id="US2#QVC2.us2" lang="en" xmltv_id="S0831">QVC2</channel>
-  <channel site="epgshare01.online" site_id="US2#FX.HD.(Pacific).us2" lang="en" xmltv_id="S0836">FX HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#Justice.Central.HD.us2" lang="en" xmltv_id="S0840">Justice Central HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Fawesome.us2" lang="en" xmltv_id="S0849">Fawesome</channel>
-  <channel site="epgshare01.online" site_id="US2#DOG.TV.us2" lang="en" xmltv_id="S0852">DOG TV</channel>
-  <channel site="epgshare01.online" site_id="US2#Cleo.TV.HD.us2" lang="en" xmltv_id="S0859">Cleo TV HD</channel>
-  <channel site="epgshare01.online" site_id="US2#HDNet.Movies.us2" lang="en" xmltv_id="S0876">HDNet Movies</channel>
-  <channel site="epgshare01.online" site_id="US2#Lifetime.Real.Women.us2" lang="en" xmltv_id="S0880">Lifetime Real Women</channel>
-  <channel site="epgshare01.online" site_id="US2#BYU-TV.us2" lang="en" xmltv_id="S0899">BYU-TV</channel>
-  <channel site="epgshare01.online" site_id="US2#Billiard.TV.us2" lang="en" xmltv_id="S0905">Billiard TV</channel>
-  <channel site="epgshare01.online" site_id="US2#Bounce.TV.us2" lang="en" xmltv_id="S0923">Bounce TV</channel>
-  <channel site="epgshare01.online" site_id="US2#Dabl.us2" lang="en" xmltv_id="S0927">Dabl</channel>
-  <channel site="epgshare01.online" site_id="US2#FOX.SOUL.us2" lang="en" xmltv_id="S0929">FOX SOUL</channel>
-  <channel site="epgshare01.online" site_id="US2#El.Rey.Network.us2" lang="en" xmltv_id="S0937">El Rey Network</channel>
-  <channel site="epgshare01.online" site_id="US2#BBC.America.HD.us2" lang="en" xmltv_id="S0940">BBC America HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Investigation.Discovery.HD.(Pacific).us2" lang="en" xmltv_id="S0961">Investigation Discovery HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#Catchy.Comedy.us2" lang="en" xmltv_id="S0963">Catchy Comedy</channel>
-  <channel site="epgshare01.online" site_id="US2#Real.Americas.Voice.us2" lang="en" xmltv_id="S0968">Real Americas Voice</channel>
-  <channel site="epgshare01.online" site_id="US2#TV.Land.HD.(Pacific).us2" lang="en" xmltv_id="S0974">TV Land HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#CHARGE!.us2" lang="en" xmltv_id="S0980">CHARGE!</channel>
-  <channel site="epgshare01.online" site_id="US2#Recipe.TV.HD.us2" lang="en" xmltv_id="S0988">Recipe TV HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Comedy.TV.HD.us2" lang="en" xmltv_id="S0992">Comedy TV HD</channel>
-  <channel site="epgshare01.online" site_id="US2#HSN2.us2" lang="en" xmltv_id="S0996">HSN2</channel>
-  <channel site="epgshare01.online" site_id="US2#Circle.Country.us2" lang="en" xmltv_id="S0998">Circle Country</channel>
-  <channel site="epgshare01.online" site_id="US2#QVC3.us2" lang="en" xmltv_id="S1008">QVC3</channel>
-  <channel site="epgshare01.online" site_id="US2#The.First.us2" lang="en" xmltv_id="S1015">The First</channel>
-  <channel site="epgshare01.online" site_id="US2#Horror.Machine.us2" lang="en" xmltv_id="S1023">Horror Machine</channel>
-  <channel site="epgshare01.online" site_id="US2#TBS.HD.(Pacific).us2" lang="en" xmltv_id="S1026">TBS HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#Blaze.TV.us2" lang="en" xmltv_id="S1029">Blaze TV</channel>
-  <channel site="epgshare01.online" site_id="US2#Science.Channel.HD.us2" lang="en" xmltv_id="S1032">Science Channel HD</channel>
-  <channel site="epgshare01.online" site_id="US2#ION.Mystery.us2" lang="en" xmltv_id="S1035">ION Mystery</channel>
-  <channel site="epgshare01.online" site_id="US2#Haunt.TV.us2" lang="en" xmltv_id="S1038">Haunt TV</channel>
-  <channel site="epgshare01.online" site_id="US2#BET.GOSPEL.us2" lang="en" xmltv_id="S1045">BET GOSPEL</channel>
-  <channel site="epgshare01.online" site_id="US2#Rewind.TV.us2" lang="en" xmltv_id="S1061">Rewind TV</channel>
-  <channel site="epgshare01.online" site_id="US2#MeTV.Toons.us2" lang="en" xmltv_id="S1067">MeTV Toons</channel>
-  <channel site="epgshare01.online" site_id="US2#MeTV.Plus.us2" lang="en" xmltv_id="S1071">MeTV Plus</channel>
-  <channel site="epgshare01.online" site_id="US2#Big.Ten.Network.HD.us2" lang="en" xmltv_id="S1091">Big Ten Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Scares.by.Shudder.us2" lang="en" xmltv_id="S1093">Scares by Shudder</channel>
-  <channel site="epgshare01.online" site_id="US2#Pure.Flix.TV.us2" lang="en" xmltv_id="S1108">Pure Flix TV</channel>
-  <channel site="epgshare01.online" site_id="US2#365BLK.us2" lang="en" xmltv_id="S1127">365BLK</channel>
-  <channel site="epgshare01.online" site_id="US2#Nosey.us2" lang="en" xmltv_id="S1136">Nosey</channel>
-  <channel site="epgshare01.online" site_id="US2#Shades.of.Black.us2" lang="en" xmltv_id="S1144">Shades of Black</channel>
-  <channel site="epgshare01.online" site_id="US2#Black.Voices.us2" lang="en" xmltv_id="S1163">Black Voices</channel>
-  <channel site="epgshare01.online" site_id="US2#NASA.Plus.us2" lang="en" xmltv_id="S1174">NASA Plus</channel>
-  <channel site="epgshare01.online" site_id="US2#80s.Sitcoms.us2" lang="en" xmltv_id="S1187">80s Sitcoms</channel>
-  <channel site="epgshare01.online" site_id="US2#90s.Sitcoms.us2" lang="en" xmltv_id="S1188">90s Sitcoms</channel>
-  <channel site="epgshare01.online" site_id="US2#BINGE-TV.us2" lang="en" xmltv_id="S1201">BINGE-TV</channel>
-  <channel site="epgshare01.online" site_id="US2#RACER.Network.HD.us2" lang="en" xmltv_id="S1207">RACER Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#BabyFirst.TV.us2" lang="en" xmltv_id="S1215">BabyFirst TV</channel>
-  <channel site="epgshare01.online" site_id="US2#Boomerang.us2" lang="en" xmltv_id="S1218">Boomerang</channel>
-  <channel site="epgshare01.online" site_id="US2#Cartoon.Network.HD.us2" lang="en" xmltv_id="S1222">Cartoon Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Cartoon.Network.(Pacific).us2" lang="en" xmltv_id="S1226">Cartoon Network (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#Disney.Channel.(Pacific).us2" lang="en" xmltv_id="S1230">Disney Channel (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#Disney.Junior.HD.us2" lang="en" xmltv_id="S1233">Disney Junior HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Disney.Junior.HD.(Pacific).us2" lang="en" xmltv_id="S1237">Disney Junior HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#Disney.XD.HD.us2" lang="en" xmltv_id="S1240">Disney XD HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Disney.XD.HD.(Pacific).us2" lang="en" xmltv_id="S1244">Disney XD HD (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#Nick.Jr.HD.us2" lang="en" xmltv_id="S1248">Nick Jr HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Nicktoons.us2" lang="en" xmltv_id="S1255">Nicktoons</channel>
-  <channel site="epgshare01.online" site_id="US2#Nickelodeon.HD.us2" lang="en" xmltv_id="S1260">Nickelodeon HD</channel>
-  <channel site="epgshare01.online" site_id="US2#PBS.KIDS.HD.us2" lang="en" xmltv_id="S1264">PBS KIDS HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Nickelodeon.(Pacific).us2" lang="en" xmltv_id="S1268">Nickelodeon (Pacific)</channel>
-  <channel site="epgshare01.online" site_id="US2#Kartoon.Channel.us2" lang="en" xmltv_id="S1270">Kartoon Channel</channel>
-  <channel site="epgshare01.online" site_id="US2#CuriosityStream.us2" lang="en" xmltv_id="S1277">Curiosity Stream</channel>
-  <channel site="epgshare01.online" site_id="US2#Jewelry.Television.us2" lang="en" xmltv_id="S1281">Jewelry Television</channel>
-  <channel site="epgshare01.online" site_id="US2#Curiosity.NOW.us2" lang="en" xmltv_id="S1287">Curiosity NOW</channel>
-  <channel site="epgshare01.online" site_id="US2#American.Crimes.us2" lang="en" xmltv_id="S1301">American Crimes</channel>
-  <channel site="epgshare01.online" site_id="US2#BET.Jams.us2" lang="en" xmltv_id="S1307">BET Jams</channel>
-  <channel site="epgshare01.online" site_id="US2#BET.Soul.us2" lang="en" xmltv_id="S1311">BET Soul</channel>
-  <channel site="epgshare01.online" site_id="US2#mtv-U.us2" lang="en" xmltv_id="S1316">mtv-U</channel>
-  <channel site="epgshare01.online" site_id="US2#MTV.Classic.us2" lang="en" xmltv_id="S1319">MTV Classic</channel>
-  <channel site="epgshare01.online" site_id="US2#Nick.Music.us2" lang="en" xmltv_id="S1327">Nick Music</channel>
-  <channel site="epgshare01.online" site_id="US2#Vevo.80s.us2" lang="en" xmltv_id="S1331">Vevo 80s</channel>
-  <channel site="epgshare01.online" site_id="US2#Vevo.Country.us2" lang="en" xmltv_id="S1334">Vevo Country</channel>
-  <channel site="epgshare01.online" site_id="US2#NRB.TV.us2" lang="en" xmltv_id="S1350">NRB TV</channel>
-  <channel site="epgshare01.online" site_id="US2#Great.American.Faith.and.Living.us2" lang="en" xmltv_id="S1366">Great American Faith and Living</channel>
-  <channel site="epgshare01.online" site_id="US2#The.Word.Network.us2" lang="en" xmltv_id="S1370">The Word Network</channel>
-  <channel site="epgshare01.online" site_id="US2#NBC.Sports.4K.us2" lang="en" xmltv_id="S1385">NBC Sports 4K</channel>
-  <channel site="epgshare01.online" site_id="US2#ABC.News.Live.us2" lang="en" xmltv_id="S2029">ABC News Live</channel>
-  <channel site="epgshare01.online" site_id="US2#CW.us2" lang="en" xmltv_id="S2330">CW</channel>
-  <channel site="epgshare01.online" site_id="US2#CBS.Sports.Network.HD.us2" lang="en" xmltv_id="S3789">CBS Sports Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Fox.Soccer.Plus.HD.us2" lang="en" xmltv_id="S3793">Fox Soccer Plus HD</channel>
-  <channel site="epgshare01.online" site_id="US2#ESPN.HD.us2" lang="en" xmltv_id="S3797">ESPN HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Space.City.Home.Network.HD.us2" lang="en" xmltv_id="S3809">Space City Home Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#ACC.Network.us2" lang="en" xmltv_id="S3814">ACC Network</channel>
-  <channel site="epgshare01.online" site_id="US2#ESPN2.HD.us2" lang="en" xmltv_id="S3817">ESPN2 HD</channel>
-  <channel site="epgshare01.online" site_id="US2#ESPNU.HD.us2" lang="en" xmltv_id="S3824">ESPNU HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Fox.Deportes.HD.us2" lang="en" xmltv_id="S3827">Fox Deportes HD</channel>
-  <channel site="epgshare01.online" site_id="US2#MSG2.HD.us2" lang="en" xmltv_id="S3831">MSG2 HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Sportsman.Channel.us2" lang="en" xmltv_id="S3835">Sportsman Channel</channel>
-  <channel site="epgshare01.online" site_id="US2#World.Fishing.Network.HD.(US).us2" lang="en" xmltv_id="S3846">World Fishing Network HD (US)</channel>
-  <channel site="epgshare01.online" site_id="US2#NFL.RedZone.HD.us2" lang="en" xmltv_id="S3853">NFL RedZone HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Marquee.Sports.Network.HD.us2" lang="en" xmltv_id="S3860">Marquee Sports Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Yes.Network.us2" lang="en" xmltv_id="S3864">Yes Network</channel>
-  <channel site="epgshare01.online" site_id="US2#NFL.Network.HD.us2" lang="en" xmltv_id="S3868">NFL Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Golf.Channel.HD.us2" lang="en" xmltv_id="S3871">Golf Channel HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Willow.Cricket.HD.us2" lang="en" xmltv_id="S3880">Willow Cricket HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Altitude.Sports.us2" lang="en" xmltv_id="S3882">Altitude Sports</channel>
-  <channel site="epgshare01.online" site_id="US2#Spectrum.SportsNet.Lakers.HD.us2" lang="en" xmltv_id="S3884">Spectrum SportsNet Lakers HD</channel>
-  <channel site="epgshare01.online" site_id="US2#ROOT.Sports.Northwest.HD.us2" lang="en" xmltv_id="S3885">ROOT Sports Northwest HD</channel>
-  <channel site="epgshare01.online" site_id="US2#SportsGrid.us2" lang="en" xmltv_id="S3891">Sports Grid</channel>
-  <channel site="epgshare01.online" site_id="US2#Root.Sports.Northwest.Plus.us2" lang="en" xmltv_id="S3893">Root Sports Northwest Plus</channel>
-  <channel site="epgshare01.online" site_id="US2#Fight.Network.us2" lang="en" xmltv_id="S3897">Fight Network</channel>
-  <channel site="epgshare01.online" site_id="US2#GOL.TV.us2" lang="en" xmltv_id="S3902">GOL TV</channel>
-  <channel site="epgshare01.online" site_id="US2#SEC.Network.HD.us2" lang="en" xmltv_id="S3906">SEC Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#CBS.Sports.Golazo.Network.us2" lang="en" xmltv_id="S3911">CBS Sports Golazo Network</channel>
-  <channel site="epgshare01.online" site_id="US2#ESPN.Deportes.HD.us2" lang="en" xmltv_id="S3916">ESPN Deportes HD</channel>
-  <channel site="epgshare01.online" site_id="US2#NBC.Sports.Philadelphia.HD.us2" lang="en" xmltv_id="S3920">NBC Sports Philadelphia HD</channel>
-  <channel site="epgshare01.online" site_id="US2#NHL.Network.HD.us2" lang="en" xmltv_id="S3927">NHL Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Altitude.Sports.2.HD.us2" lang="en" xmltv_id="S3929">Altitude Sports 2 HD</channel>
-  <channel site="epgshare01.online" site_id="US2#NASCAR.Channel.us2" lang="en" xmltv_id="S3966">NASCAR Channel</channel>
-  <channel site="epgshare01.online" site_id="US2#ESPN8.The.Ocho.us2" lang="en" xmltv_id="S3969">ESPN8 The Ocho</channel>
-  <channel site="epgshare01.online" site_id="US2#Next.Level.Sports.HD.us2" lang="en" xmltv_id="S3987">Next Level Sports HD</channel>
-  <channel site="epgshare01.online" site_id="US2#CBS.Sports.HQ.us2" lang="en" xmltv_id="S3992">CBS Sports HQ</channel>
-  <channel site="epgshare01.online" site_id="US2#Bowling.TV.us2" lang="en" xmltv_id="S4004">Bowling TV</channel>
-  <channel site="epgshare01.online" site_id="US2#NBC.Sports.Bay.Area.HD.us2" lang="en" xmltv_id="S4017">NBC Sports Bay Area HD</channel>
-  <channel site="epgshare01.online" site_id="US2#NBC.Sports.Boston.HD.us2" lang="en" xmltv_id="S4021">NBC Sports Boston HD</channel>
-  <channel site="epgshare01.online" site_id="US2#NBC.Sports.Now.us2" lang="en" xmltv_id="S4023">NBC Sports Now</channel>
-  <channel site="epgshare01.online" site_id="US2#NBC.Sports.California.Plus.us2" lang="en" xmltv_id="S4027">NBC Sports California Plus</channel>
-  <channel site="epgshare01.online" site_id="US2#Monumental.Sports.Network.HD.us2" lang="en" xmltv_id="S4031">Monumental Sports Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#NBC.Sports.Philadelphia.Plus.us2" lang="en" xmltv_id="S4038">NBC Sports Philadelphia Plus</channel>
-  <channel site="epgshare01.online" site_id="US2#beIN.Sports.USA.HD.us2" lang="en" xmltv_id="S4043">beIN Sports USA HD</channel>
-  <channel site="epgshare01.online" site_id="US2#NBA.TV.HD.us2" lang="en" xmltv_id="S4061">NBA TV HD</channel>
-  <channel site="epgshare01.online" site_id="US2#MLB.Network.HD.us2" lang="en" xmltv_id="S4066">MLB Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#USA.Network.HD.us2" lang="en" xmltv_id="S4072">USA Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#WAPA.America.us2" lang="en" xmltv_id="S4075">WAPA America</channel>
-  <channel site="epgshare01.online" site_id="US2#CNN.En.Español.us2" lang="en" xmltv_id="S4077">CNN En Español</channel>
-  <channel site="epgshare01.online" site_id="US2#Atreseries.us2" lang="en" xmltv_id="S4082">Atreseries</channel>
-  <channel site="epgshare01.online" site_id="US2#Bandamax.us2" lang="en" xmltv_id="S4085">Bandamax</channel>
-  <channel site="epgshare01.online" site_id="US2#De.Pelicula.us2" lang="en" xmltv_id="S4088">De Pelicula</channel>
-  <channel site="epgshare01.online" site_id="US2#NTN24.us2" lang="en" xmltv_id="S4095">NTN24</channel>
-  <channel site="epgshare01.online" site_id="US2#Baby.TV.US.us2" lang="en" xmltv_id="S4107">Baby TV US</channel>
-  <channel site="epgshare01.online" site_id="US2#Nat.Geo.Mundo.us2" lang="en" xmltv_id="S4111">Nat Geo Mundo</channel>
-  <channel site="epgshare01.online" site_id="US2#Mexicanal.us2" lang="en" xmltv_id="S4114">Mexicanal</channel>
-  <channel site="epgshare01.online" site_id="US2#Zona.Futbol.us2" lang="en" xmltv_id="S4118">Zona Futbol</channel>
-  <channel site="epgshare01.online" site_id="US2#HITN.us2" lang="en" xmltv_id="S4120">HITN</channel>
-  <channel site="epgshare01.online" site_id="US2#Estrella.TV.us2" lang="en" xmltv_id="S4127">Estrella TV</channel>
-  <channel site="epgshare01.online" site_id="US2#Mega.TV.HD.us2" lang="en" xmltv_id="S4133">Mega TV HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Antena.3.Internacional.us2" lang="en" xmltv_id="S4136">Antena 3 Internacional</channel>
-  <channel site="epgshare01.online" site_id="US2#Cine.Mexicano.US.Feed.us2" lang="en" xmltv_id="S4142">Cine Mexicano US Feed</channel>
-  <channel site="epgshare01.online" site_id="US2#TUDN.us2" lang="en" xmltv_id="S4180">TUDN</channel>
+  <channel site="epgshare01.online" site_id="US2#Showtime.2.HD.us2" lang="en" xmltv_id="S0227">Showtime 2 HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Paramount+.with.Showtime.HD.us2" lang="en" xmltv_id="S0231">Paramount+ with Showtime HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Showtime.Extreme.HD.us2" lang="en" xmltv_id="S0235">Showtime Extreme HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Showtime.Familyzone.HD.us2" lang="en" xmltv_id="S0239">Showtime Familyzone HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Showtime.Next.HD.us2" lang="en" xmltv_id="S0243">Showtime Next HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Paramount+.with.Showtime.HD.(Pacific).us2" lang="en" xmltv_id="S0249">Paramount+ with Showtime HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#Showtime.Women.HD.us2" lang="en" xmltv_id="S0253">Showtime Women HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Sony.Movie.Channel.HD.us2" lang="en" xmltv_id="S0255">Sony Movie Channel HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Starz.Cinema.HD.us2" lang="en" xmltv_id="S0258">Starz Cinema HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Starz.Comedy.HD.us2" lang="en" xmltv_id="S0262">Starz Comedy HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Starz.HD.us2" lang="en" xmltv_id="S0266">Starz HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Starz.Encore.Action.HD.us2" lang="en" xmltv_id="S0270">Starz Encore Action HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Starz.Encore.Black.us2" lang="en" xmltv_id="S0274">Starz Encore Black</channel>
+  <channel site="epgshare01.online" site_id="US2#Starz.Encore.Classic.us2" lang="en" xmltv_id="S0278">Starz Encore Classic</channel>
+  <channel site="epgshare01.online" site_id="US2#Starz.Encore.HD.us2" lang="en" xmltv_id="S0282">Starz Encore HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Starz.Edge.HD.us2" lang="en" xmltv_id="S0286">Starz Edge HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Starz.Encore.Family.SD.us2" lang="en" xmltv_id="S0290">Starz Encore Family SD</channel>
+  <channel site="epgshare01.online" site_id="US2#Starz.Encore.Suspense.us2" lang="en" xmltv_id="S0294">Starz Encore Suspense</channel>
+  <channel site="epgshare01.online" site_id="US2#Starz.Encore.(Pacific).us2" lang="en" xmltv_id="S0298">Starz Encore (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#Starz.Encore.Westerns.SD.us2" lang="en" xmltv_id="S0302">Starz Encore Westerns SD</channel>
+  <channel site="epgshare01.online" site_id="US2#Starz.in.Black.HD.us2" lang="en" xmltv_id="S0306">Starz in Black HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Starz.HD.(Pacific).us2" lang="en" xmltv_id="S0310">Starz HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#SundanceTV.HD.us2" lang="en" xmltv_id="S0314">SundanceTV HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Cinemax.Action.us2" lang="en" xmltv_id="S0321">Cinemax Action</channel>
+  <channel site="epgshare01.online" site_id="US2#SHO.x.BET.HD.us2" lang="en" xmltv_id="S0325">SHO x BET HD</channel>
+  <channel site="epgshare01.online" site_id="US2#The.Movie.Channel.HD.us2" lang="en" xmltv_id="S0328">The Movie Channel HD</channel>
+  <channel site="epgshare01.online" site_id="US2#IndiePlex.HD.us2" lang="en" xmltv_id="S0333">IndiePlex HD</channel>
+  <channel site="epgshare01.online" site_id="US2#MoviePlex.HD.us2" lang="en" xmltv_id="S0337">MoviePlex HD</channel>
+  <channel site="epgshare01.online" site_id="US2#CINEVAULT.Westerns.us2" lang="en" xmltv_id="S0351">CINEVAULT Westerns</channel>
+  <channel site="epgshare01.online" site_id="US2#AMC+.us2" lang="en" xmltv_id="S0360">AMC+</channel>
+  <channel site="epgshare01.online" site_id="US2#PixL.us2" lang="en" xmltv_id="S0363">Pix L</channel>
+  <channel site="epgshare01.online" site_id="US2#Turner.Classic.Movies.HD.us2" lang="en" xmltv_id="S0369">Turner Classic Movies HD</channel>
+  <channel site="epgshare01.online" site_id="US2#ScreenPix.Westerns.us2" lang="en" xmltv_id="S0382">ScreenPix Westerns</channel>
+  <channel site="epgshare01.online" site_id="US2#ScreenPix.us2" lang="en" xmltv_id="S0384">Screen Pix</channel>
+  <channel site="epgshare01.online" site_id="US2#ScreenPix.Action.us2" lang="en" xmltv_id="S0387">ScreenPix Action</channel>
+  <channel site="epgshare01.online" site_id="US2#ScreenPix.Voices.us2" lang="en" xmltv_id="S0389">ScreenPix Voices</channel>
+  <channel site="epgshare01.online" site_id="US2#Family.Movie.Classics.us2" lang="en" xmltv_id="S0394">Family Movie Classics</channel>
+  <channel site="epgshare01.online" site_id="US2#Movies!.us2" lang="en" xmltv_id="S0399">Movies!</channel>
+  <channel site="epgshare01.online" site_id="US2#Cinevault.Classics.us2" lang="en" xmltv_id="S0401">Cinevault Classics</channel>
+  <channel site="epgshare01.online" site_id="US2#CINEVAULT.us2" lang="en" xmltv_id="S0403">CINEVAULT</channel>
+  <channel site="epgshare01.online" site_id="US2#Filmrise.Mysteries.us2" lang="en" xmltv_id="S0416">Filmrise Mysteries</channel>
+  <channel site="epgshare01.online" site_id="US2#Universal.Action.us2" lang="en" xmltv_id="S0419">Universal Action</channel>
+  <channel site="epgshare01.online" site_id="US2#Universal.Movies.us2" lang="en" xmltv_id="S0424">Universal Movies</channel>
+  <channel site="epgshare01.online" site_id="US2#Flix.us2" lang="en" xmltv_id="S0434">Flix</channel>
+  <channel site="epgshare01.online" site_id="US2#Universal.Crime.us2" lang="en" xmltv_id="S0436">Universal Crime</channel>
+  <channel site="epgshare01.online" site_id="US2#MGM.Presents:.Westerns.us2" lang="en" xmltv_id="S0474">MGM Presents: Westerns</channel>
+  <channel site="epgshare01.online" site_id="US2#Movie.Hub.us2" lang="en" xmltv_id="S0483">Movie Hub</channel>
+  <channel site="epgshare01.online" site_id="US2#Movie.Hub.Action.us2" lang="en" xmltv_id="S0485">Movie Hub Action</channel>
+  <channel site="epgshare01.online" site_id="US2#Movie.Hub.Romance.us2" lang="en" xmltv_id="S0487">Movie Hub Romance</channel>
+  <channel site="epgshare01.online" site_id="US2#Grjngo.-.Western.Movies.us2" lang="en" xmltv_id="S0489">Grjngo - Western Movies</channel>
+  <channel site="epgshare01.online" site_id="US2#Universal.Monsters.us2" lang="en" xmltv_id="S0492">Universal Monsters</channel>
+  <channel site="epgshare01.online" site_id="US2#AMC.HD.us2" lang="en" xmltv_id="S0498">AMC HD</channel>
+  <channel site="epgshare01.online" site_id="US2#A.and.E.HD.East.us2" lang="en" xmltv_id="S0501">A and E HD East</channel>
+  <channel site="epgshare01.online" site_id="US2#AccuWeather.HD.us2" lang="en" xmltv_id="S0506">AccuWeather HD</channel>
+  <channel site="epgshare01.online" site_id="US2#American.Heroes.Channel.HD.us2" lang="en" xmltv_id="S0510">American Heroes Channel HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Animal.Planet.HD.us2" lang="en" xmltv_id="S0514">Animal Planet HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Animal.Planet.HD.(Pacific).us2" lang="en" xmltv_id="S0518">Animal Planet HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#ASPiRE.HD.us2" lang="en" xmltv_id="S0519">ASPiRE HD</channel>
+  <channel site="epgshare01.online" site_id="US2#AXS.TV.us2" lang="en" xmltv_id="S0525">AXS TV</channel>
+  <channel site="epgshare01.online" site_id="US2#BET.HD.us2" lang="en" xmltv_id="S0527">BET HD</channel>
+  <channel site="epgshare01.online" site_id="US2#BET.Her.us2" lang="en" xmltv_id="S0532">BET Her</channel>
+  <channel site="epgshare01.online" site_id="US2#BET.HD.(Pacific).us2" lang="en" xmltv_id="S0535">BET HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#Bravo.HD.us2" lang="en" xmltv_id="S0539">Bravo HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Bravo.(Pacific).us2" lang="en" xmltv_id="S0543">Bravo (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#Comedy.Central.HD.us2" lang="en" xmltv_id="S0550">Comedy Central HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Court.TV.us2" lang="en" xmltv_id="S0558">Court TV</channel>
+  <channel site="epgshare01.online" site_id="US2#COZI.TV.us2" lang="en" xmltv_id="S0562">COZI TV</channel>
+  <channel site="epgshare01.online" site_id="US2#Crime.and.Investigation.Network.HD.us2" lang="en" xmltv_id="S0567">Crime and Investigation Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Destination.America.HD.us2" lang="en" xmltv_id="S0571">Destination America HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Discovery.Channel.HD.us2" lang="en" xmltv_id="S0574">Discovery Channel HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Discovery.Family.Channel.HD.us2" lang="en" xmltv_id="S0579">Discovery Family Channel HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Discovery.Life.Channel.us2" lang="en" xmltv_id="S0583">Discovery Life Channel</channel>
+  <channel site="epgshare01.online" site_id="US2#Magnolia.Network.HD.us2" lang="en" xmltv_id="S0592">Magnolia Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Food.Network.HD.us2" lang="en" xmltv_id="S0600">Food Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Freeform.HD.us2" lang="en" xmltv_id="S0606">Freeform HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Freeform.Pacific.us2" lang="en" xmltv_id="S0610">Freeform Pacific</channel>
+  <channel site="epgshare01.online" site_id="US2#Fuse.HD.us2" lang="en" xmltv_id="S0614">Fuse HD</channel>
+  <channel site="epgshare01.online" site_id="US2#QVC.HD.us2" lang="en" xmltv_id="S0623">QVC HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Rai.Italia.us2" lang="en" xmltv_id="S0625">Rai Italia</channel>
+  <channel site="epgshare01.online" site_id="US2#RFD.TV.HD.us2" lang="en" xmltv_id="S0633">RFD TV HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Syfy.HD.us2" lang="en" xmltv_id="S0637">Syfy HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Syfy.HD.(Pacific).us2" lang="en" xmltv_id="S0641">Syfy HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#Tastemade.us2" lang="en" xmltv_id="S0642">Tastemade</channel>
+  <channel site="epgshare01.online" site_id="US2#TBS.HD.us2" lang="en" xmltv_id="S0648">TBS HD</channel>
+  <channel site="epgshare01.online" site_id="US2#The.Cowboy.Channel.us2" lang="en" xmltv_id="S0651">The Cowboy Channel</channel>
+  <channel site="epgshare01.online" site_id="US2#The.Weather.Channel.HD.us2" lang="en" xmltv_id="S0655">The Weather Channel HD</channel>
+  <channel site="epgshare01.online" site_id="US2#TLC.HD.(US).us2" lang="en" xmltv_id="S0659">TLC HD (US)</channel>
+  <channel site="epgshare01.online" site_id="US2#TLC.HD.(Pacific).us2" lang="en" xmltv_id="S0662">TLC HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#TNT.HD.us2" lang="en" xmltv_id="S0664">TNT HD</channel>
+  <channel site="epgshare01.online" site_id="US2#TNT.HD.(Pacific).us2" lang="en" xmltv_id="S0668">TNT HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#truTV.HD.us2" lang="en" xmltv_id="S0678">truTV HD</channel>
+  <channel site="epgshare01.online" site_id="US2#truTV.HD.(Pacific).us2" lang="en" xmltv_id="S0682">truTV HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#TV.ONE.HD.us2" lang="en" xmltv_id="S0685">TV ONE HD</channel>
+  <channel site="epgshare01.online" site_id="US2#TV.Land.HD.us2" lang="en" xmltv_id="S0689">TV Land HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Vice.HD.us2" lang="en" xmltv_id="S0696">Vice HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Logo.us2" lang="en" xmltv_id="S0703">Logo</channel>
+  <channel site="epgshare01.online" site_id="US2#FXX.HD.us2" lang="en" xmltv_id="S0707">FXX HD</channel>
+  <channel site="epgshare01.online" site_id="US2#FXX.HD.(Pacific).us2" lang="en" xmltv_id="S0711">FXX HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#Great.American.Family.HD.us2" lang="en" xmltv_id="S0715">Great American Family HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Game.Show.Network.HD.us2" lang="en" xmltv_id="S0719">Game Show Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Hallmark.Channel.HD.us2" lang="en" xmltv_id="S0724">Hallmark Channel HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Hallmark.Family.us2" lang="en" xmltv_id="S0728">Hallmark Family</channel>
+  <channel site="epgshare01.online" site_id="US2#Hallmark.Mystery.HD.us2" lang="en" xmltv_id="S0732">Hallmark Mystery HD</channel>
+  <channel site="epgshare01.online" site_id="US2#History.HD.us2" lang="en" xmltv_id="S0740">History HD</channel>
+  <channel site="epgshare01.online" site_id="US2#IFC.HD.us2" lang="en" xmltv_id="S0744">IFC HD</channel>
+  <channel site="epgshare01.online" site_id="US2#INSP.HD.us2" lang="en" xmltv_id="S0749">INSP HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Investigation.Discovery.HD.us2" lang="en" xmltv_id="S0753">Investigation Discovery HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Law.and.Crime.us2" lang="en" xmltv_id="S0757">Law and Crime</channel>
+  <channel site="epgshare01.online" site_id="US2#Lifetime.HD.us2" lang="en" xmltv_id="S0760">Lifetime HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Me.TV.Network.us2" lang="en" xmltv_id="S0767">Me TV Network</channel>
+  <channel site="epgshare01.online" site_id="US2#Oprah.Winfrey.Network.HD.us2" lang="en" xmltv_id="S0773">Oprah Winfrey Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Outdoor.Channel.HD.us2" lang="en" xmltv_id="S0776">Outdoor Channel HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Ovation.HD.us2" lang="en" xmltv_id="S0783">Ovation HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Paramount.Network.HD.us2" lang="en" xmltv_id="S0793">Paramount Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#CMT.HD.us2" lang="en" xmltv_id="S0803">CMT HD</channel>
+  <channel site="epgshare01.online" site_id="US2#VH1.HD.us2" lang="en" xmltv_id="S0815">VH1 HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Comedy.Central.HD.(Pacific).us2" lang="en" xmltv_id="S0822">Comedy Central HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#Shorts.TV.us2" lang="en" xmltv_id="S0827">Shorts TV</channel>
+  <channel site="epgshare01.online" site_id="US2#QVC2.us2" lang="en" xmltv_id="S0830">QVC2</channel>
+  <channel site="epgshare01.online" site_id="US2#FX.HD.(Pacific).us2" lang="en" xmltv_id="S0835">FX HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#Justice.Central.HD.us2" lang="en" xmltv_id="S0839">Justice Central HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Fawesome.us2" lang="en" xmltv_id="S0848">Fawesome</channel>
+  <channel site="epgshare01.online" site_id="US2#DOG.TV.us2" lang="en" xmltv_id="S0851">DOG TV</channel>
+  <channel site="epgshare01.online" site_id="US2#Cleo.TV.HD.us2" lang="en" xmltv_id="S0858">Cleo TV HD</channel>
+  <channel site="epgshare01.online" site_id="US2#HDNet.Movies.us2" lang="en" xmltv_id="S0875">HDNet Movies</channel>
+  <channel site="epgshare01.online" site_id="US2#Lifetime.Real.Women.us2" lang="en" xmltv_id="S0879">Lifetime Real Women</channel>
+  <channel site="epgshare01.online" site_id="US2#BYU-TV.us2" lang="en" xmltv_id="S0898">BYU-TV</channel>
+  <channel site="epgshare01.online" site_id="US2#Billiard.TV.us2" lang="en" xmltv_id="S0904">Billiard TV</channel>
+  <channel site="epgshare01.online" site_id="US2#Bounce.TV.us2" lang="en" xmltv_id="S0922">Bounce TV</channel>
+  <channel site="epgshare01.online" site_id="US2#Dabl.us2" lang="en" xmltv_id="S0926">Dabl</channel>
+  <channel site="epgshare01.online" site_id="US2#FOX.SOUL.us2" lang="en" xmltv_id="S0928">FOX SOUL</channel>
+  <channel site="epgshare01.online" site_id="US2#El.Rey.Network.us2" lang="en" xmltv_id="S0936">El Rey Network</channel>
+  <channel site="epgshare01.online" site_id="US2#BBC.America.HD.us2" lang="en" xmltv_id="S0939">BBC America HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Investigation.Discovery.HD.(Pacific).us2" lang="en" xmltv_id="S0960">Investigation Discovery HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#Catchy.Comedy.us2" lang="en" xmltv_id="S0962">Catchy Comedy</channel>
+  <channel site="epgshare01.online" site_id="US2#Real.Americas.Voice.us2" lang="en" xmltv_id="S0967">Real Americas Voice</channel>
+  <channel site="epgshare01.online" site_id="US2#TV.Land.HD.(Pacific).us2" lang="en" xmltv_id="S0973">TV Land HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#CHARGE!.us2" lang="en" xmltv_id="S0979">CHARGE!</channel>
+  <channel site="epgshare01.online" site_id="US2#Recipe.TV.HD.us2" lang="en" xmltv_id="S0987">Recipe TV HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Comedy.TV.HD.us2" lang="en" xmltv_id="S0991">Comedy TV HD</channel>
+  <channel site="epgshare01.online" site_id="US2#HSN2.us2" lang="en" xmltv_id="S0995">HSN2</channel>
+  <channel site="epgshare01.online" site_id="US2#Circle.Country.us2" lang="en" xmltv_id="S0997">Circle Country</channel>
+  <channel site="epgshare01.online" site_id="US2#QVC3.us2" lang="en" xmltv_id="S1007">QVC3</channel>
+  <channel site="epgshare01.online" site_id="US2#The.First.us2" lang="en" xmltv_id="S1014">The First</channel>
+  <channel site="epgshare01.online" site_id="US2#Horror.Machine.us2" lang="en" xmltv_id="S1022">Horror Machine</channel>
+  <channel site="epgshare01.online" site_id="US2#TBS.HD.(Pacific).us2" lang="en" xmltv_id="S1025">TBS HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#Blaze.TV.us2" lang="en" xmltv_id="S1028">Blaze TV</channel>
+  <channel site="epgshare01.online" site_id="US2#Science.Channel.HD.us2" lang="en" xmltv_id="S1031">Science Channel HD</channel>
+  <channel site="epgshare01.online" site_id="US2#ION.Mystery.us2" lang="en" xmltv_id="S1034">ION Mystery</channel>
+  <channel site="epgshare01.online" site_id="US2#Haunt.TV.us2" lang="en" xmltv_id="S1037">Haunt TV</channel>
+  <channel site="epgshare01.online" site_id="US2#BET.GOSPEL.us2" lang="en" xmltv_id="S1044">BET GOSPEL</channel>
+  <channel site="epgshare01.online" site_id="US2#Rewind.TV.us2" lang="en" xmltv_id="S1060">Rewind TV</channel>
+  <channel site="epgshare01.online" site_id="US2#MeTV.Toons.us2" lang="en" xmltv_id="S1066">MeTV Toons</channel>
+  <channel site="epgshare01.online" site_id="US2#MeTV.Plus.us2" lang="en" xmltv_id="S1070">MeTV Plus</channel>
+  <channel site="epgshare01.online" site_id="US2#Big.Ten.Network.HD.us2" lang="en" xmltv_id="S1090">Big Ten Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Scares.by.Shudder.us2" lang="en" xmltv_id="S1092">Scares by Shudder</channel>
+  <channel site="epgshare01.online" site_id="US2#Pure.Flix.TV.us2" lang="en" xmltv_id="S1107">Pure Flix TV</channel>
+  <channel site="epgshare01.online" site_id="US2#365BLK.us2" lang="en" xmltv_id="S1126">365BLK</channel>
+  <channel site="epgshare01.online" site_id="US2#Nosey.us2" lang="en" xmltv_id="S1135">Nosey</channel>
+  <channel site="epgshare01.online" site_id="US2#Shades.of.Black.us2" lang="en" xmltv_id="S1143">Shades of Black</channel>
+  <channel site="epgshare01.online" site_id="US2#Black.Voices.us2" lang="en" xmltv_id="S1162">Black Voices</channel>
+  <channel site="epgshare01.online" site_id="US2#NASA.Plus.us2" lang="en" xmltv_id="S1173">NASA Plus</channel>
+  <channel site="epgshare01.online" site_id="US2#80s.Sitcoms.us2" lang="en" xmltv_id="S1186">80s Sitcoms</channel>
+  <channel site="epgshare01.online" site_id="US2#90s.Sitcoms.us2" lang="en" xmltv_id="S1187">90s Sitcoms</channel>
+  <channel site="epgshare01.online" site_id="US2#BINGE-TV.us2" lang="en" xmltv_id="S1200">BINGE-TV</channel>
+  <channel site="epgshare01.online" site_id="US2#RACER.Network.HD.us2" lang="en" xmltv_id="S1206">RACER Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#BabyFirst.TV.us2" lang="en" xmltv_id="S1214">BabyFirst TV</channel>
+  <channel site="epgshare01.online" site_id="US2#Boomerang.us2" lang="en" xmltv_id="S1217">Boomerang</channel>
+  <channel site="epgshare01.online" site_id="US2#Cartoon.Network.HD.us2" lang="en" xmltv_id="S1221">Cartoon Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Cartoon.Network.(Pacific).us2" lang="en" xmltv_id="S1225">Cartoon Network (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#Disney.Channel.(Pacific).us2" lang="en" xmltv_id="S1229">Disney Channel (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#Disney.Junior.HD.us2" lang="en" xmltv_id="S1232">Disney Junior HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Disney.Junior.HD.(Pacific).us2" lang="en" xmltv_id="S1236">Disney Junior HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#Disney.XD.HD.us2" lang="en" xmltv_id="S1239">Disney XD HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Disney.XD.HD.(Pacific).us2" lang="en" xmltv_id="S1243">Disney XD HD (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#Nick.Jr.HD.us2" lang="en" xmltv_id="S1247">Nick Jr HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Nicktoons.us2" lang="en" xmltv_id="S1254">Nicktoons</channel>
+  <channel site="epgshare01.online" site_id="US2#Nickelodeon.HD.us2" lang="en" xmltv_id="S1259">Nickelodeon HD</channel>
+  <channel site="epgshare01.online" site_id="US2#PBS.KIDS.HD.us2" lang="en" xmltv_id="S1263">PBS KIDS HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Nickelodeon.(Pacific).us2" lang="en" xmltv_id="S1267">Nickelodeon (Pacific)</channel>
+  <channel site="epgshare01.online" site_id="US2#Kartoon.Channel.us2" lang="en" xmltv_id="S1269">Kartoon Channel</channel>
+  <channel site="epgshare01.online" site_id="US2#CuriosityStream.us2" lang="en" xmltv_id="S1276">Curiosity Stream</channel>
+  <channel site="epgshare01.online" site_id="US2#Jewelry.Television.us2" lang="en" xmltv_id="S1280">Jewelry Television</channel>
+  <channel site="epgshare01.online" site_id="US2#Curiosity.NOW.us2" lang="en" xmltv_id="S1286">Curiosity NOW</channel>
+  <channel site="epgshare01.online" site_id="US2#American.Crimes.us2" lang="en" xmltv_id="S1300">American Crimes</channel>
+  <channel site="epgshare01.online" site_id="US2#BET.Jams.us2" lang="en" xmltv_id="S1306">BET Jams</channel>
+  <channel site="epgshare01.online" site_id="US2#BET.Soul.us2" lang="en" xmltv_id="S1310">BET Soul</channel>
+  <channel site="epgshare01.online" site_id="US2#mtv-U.us2" lang="en" xmltv_id="S1315">mtv-U</channel>
+  <channel site="epgshare01.online" site_id="US2#MTV.Classic.us2" lang="en" xmltv_id="S1318">MTV Classic</channel>
+  <channel site="epgshare01.online" site_id="US2#Nick.Music.us2" lang="en" xmltv_id="S1326">Nick Music</channel>
+  <channel site="epgshare01.online" site_id="US2#Vevo.80s.us2" lang="en" xmltv_id="S1330">Vevo 80s</channel>
+  <channel site="epgshare01.online" site_id="US2#Vevo.Country.us2" lang="en" xmltv_id="S1333">Vevo Country</channel>
+  <channel site="epgshare01.online" site_id="US2#NRB.TV.us2" lang="en" xmltv_id="S1349">NRB TV</channel>
+  <channel site="epgshare01.online" site_id="US2#Great.American.Faith.and.Living.us2" lang="en" xmltv_id="S1365">Great American Faith and Living</channel>
+  <channel site="epgshare01.online" site_id="US2#The.Word.Network.us2" lang="en" xmltv_id="S1369">The Word Network</channel>
+  <channel site="epgshare01.online" site_id="US2#NBC.Sports.4K.us2" lang="en" xmltv_id="S1384">NBC Sports 4K</channel>
+  <channel site="epgshare01.online" site_id="US2#ABC.News.Live.us2" lang="en" xmltv_id="S2028">ABC News Live</channel>
+  <channel site="epgshare01.online" site_id="US2#CW.us2" lang="en" xmltv_id="S2329">CW</channel>
+  <channel site="epgshare01.online" site_id="US2#CBS.Sports.Network.HD.us2" lang="en" xmltv_id="S3788">CBS Sports Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Fox.Soccer.Plus.HD.us2" lang="en" xmltv_id="S3792">Fox Soccer Plus HD</channel>
+  <channel site="epgshare01.online" site_id="US2#ESPN.HD.us2" lang="en" xmltv_id="S3796">ESPN HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Space.City.Home.Network.HD.us2" lang="en" xmltv_id="S3808">Space City Home Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#ACC.Network.us2" lang="en" xmltv_id="S3813">ACC Network</channel>
+  <channel site="epgshare01.online" site_id="US2#ESPN2.HD.us2" lang="en" xmltv_id="S3816">ESPN2 HD</channel>
+  <channel site="epgshare01.online" site_id="US2#ESPNU.HD.us2" lang="en" xmltv_id="S3823">ESPNU HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Fox.Deportes.HD.us2" lang="en" xmltv_id="S3826">Fox Deportes HD</channel>
+  <channel site="epgshare01.online" site_id="US2#MSG2.HD.us2" lang="en" xmltv_id="S3830">MSG2 HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Sportsman.Channel.us2" lang="en" xmltv_id="S3834">Sportsman Channel</channel>
+  <channel site="epgshare01.online" site_id="US2#World.Fishing.Network.HD.(US).us2" lang="en" xmltv_id="S3845">World Fishing Network HD (US)</channel>
+  <channel site="epgshare01.online" site_id="US2#NFL.RedZone.HD.us2" lang="en" xmltv_id="S3852">NFL RedZone HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Marquee.Sports.Network.HD.us2" lang="en" xmltv_id="S3859">Marquee Sports Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Yes.Network.us2" lang="en" xmltv_id="S3863">Yes Network</channel>
+  <channel site="epgshare01.online" site_id="US2#NFL.Network.HD.us2" lang="en" xmltv_id="S3867">NFL Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Golf.Channel.HD.us2" lang="en" xmltv_id="S3870">Golf Channel HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Willow.Cricket.HD.us2" lang="en" xmltv_id="S3879">Willow Cricket HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Altitude.Sports.us2" lang="en" xmltv_id="S3881">Altitude Sports</channel>
+  <channel site="epgshare01.online" site_id="US2#Spectrum.SportsNet.Lakers.HD.us2" lang="en" xmltv_id="S3883">Spectrum SportsNet Lakers HD</channel>
+  <channel site="epgshare01.online" site_id="US2#ROOT.Sports.Northwest.HD.us2" lang="en" xmltv_id="S3884">ROOT Sports Northwest HD</channel>
+  <channel site="epgshare01.online" site_id="US2#SportsGrid.us2" lang="en" xmltv_id="S3890">Sports Grid</channel>
+  <channel site="epgshare01.online" site_id="US2#Root.Sports.Northwest.Plus.us2" lang="en" xmltv_id="S3892">Root Sports Northwest Plus</channel>
+  <channel site="epgshare01.online" site_id="US2#Fight.Network.us2" lang="en" xmltv_id="S3896">Fight Network</channel>
+  <channel site="epgshare01.online" site_id="US2#GOL.TV.us2" lang="en" xmltv_id="S3901">GOL TV</channel>
+  <channel site="epgshare01.online" site_id="US2#SEC.Network.HD.us2" lang="en" xmltv_id="S3905">SEC Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#CBS.Sports.Golazo.Network.us2" lang="en" xmltv_id="S3910">CBS Sports Golazo Network</channel>
+  <channel site="epgshare01.online" site_id="US2#ESPN.Deportes.HD.us2" lang="en" xmltv_id="S3915">ESPN Deportes HD</channel>
+  <channel site="epgshare01.online" site_id="US2#NBC.Sports.Philadelphia.HD.us2" lang="en" xmltv_id="S3919">NBC Sports Philadelphia HD</channel>
+  <channel site="epgshare01.online" site_id="US2#NHL.Network.HD.us2" lang="en" xmltv_id="S3926">NHL Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Altitude.Sports.2.HD.us2" lang="en" xmltv_id="S3928">Altitude Sports 2 HD</channel>
+  <channel site="epgshare01.online" site_id="US2#NASCAR.Channel.us2" lang="en" xmltv_id="S3965">NASCAR Channel</channel>
+  <channel site="epgshare01.online" site_id="US2#ESPN8.The.Ocho.us2" lang="en" xmltv_id="S3968">ESPN8 The Ocho</channel>
+  <channel site="epgshare01.online" site_id="US2#Next.Level.Sports.HD.us2" lang="en" xmltv_id="S3986">Next Level Sports HD</channel>
+  <channel site="epgshare01.online" site_id="US2#CBS.Sports.HQ.us2" lang="en" xmltv_id="S3991">CBS Sports HQ</channel>
+  <channel site="epgshare01.online" site_id="US2#Bowling.TV.us2" lang="en" xmltv_id="S4003">Bowling TV</channel>
+  <channel site="epgshare01.online" site_id="US2#NBC.Sports.Bay.Area.HD.us2" lang="en" xmltv_id="S4016">NBC Sports Bay Area HD</channel>
+  <channel site="epgshare01.online" site_id="US2#NBC.Sports.Boston.HD.us2" lang="en" xmltv_id="S4020">NBC Sports Boston HD</channel>
+  <channel site="epgshare01.online" site_id="US2#NBC.Sports.Now.us2" lang="en" xmltv_id="S4022">NBC Sports Now</channel>
+  <channel site="epgshare01.online" site_id="US2#NBC.Sports.California.Plus.us2" lang="en" xmltv_id="S4026">NBC Sports California Plus</channel>
+  <channel site="epgshare01.online" site_id="US2#Monumental.Sports.Network.HD.us2" lang="en" xmltv_id="S4030">Monumental Sports Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#NBC.Sports.Philadelphia.Plus.us2" lang="en" xmltv_id="S4037">NBC Sports Philadelphia Plus</channel>
+  <channel site="epgshare01.online" site_id="US2#beIN.Sports.USA.HD.us2" lang="en" xmltv_id="S4042">beIN Sports USA HD</channel>
+  <channel site="epgshare01.online" site_id="US2#NBA.TV.HD.us2" lang="en" xmltv_id="S4060">NBA TV HD</channel>
+  <channel site="epgshare01.online" site_id="US2#MLB.Network.HD.us2" lang="en" xmltv_id="S4065">MLB Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#USA.Network.HD.us2" lang="en" xmltv_id="S4071">USA Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#WAPA.America.us2" lang="en" xmltv_id="S4074">WAPA America</channel>
+  <channel site="epgshare01.online" site_id="US2#CNN.En.Español.us2" lang="en" xmltv_id="S4076">CNN En Español</channel>
+  <channel site="epgshare01.online" site_id="US2#Atreseries.us2" lang="en" xmltv_id="S4081">Atreseries</channel>
+  <channel site="epgshare01.online" site_id="US2#Bandamax.us2" lang="en" xmltv_id="S4084">Bandamax</channel>
+  <channel site="epgshare01.online" site_id="US2#De.Pelicula.us2" lang="en" xmltv_id="S4087">De Pelicula</channel>
+  <channel site="epgshare01.online" site_id="US2#NTN24.us2" lang="en" xmltv_id="S4094">NTN24</channel>
+  <channel site="epgshare01.online" site_id="US2#Baby.TV.US.us2" lang="en" xmltv_id="S4106">Baby TV US</channel>
+  <channel site="epgshare01.online" site_id="US2#Nat.Geo.Mundo.us2" lang="en" xmltv_id="S4110">Nat Geo Mundo</channel>
+  <channel site="epgshare01.online" site_id="US2#Mexicanal.us2" lang="en" xmltv_id="S4113">Mexicanal</channel>
+  <channel site="epgshare01.online" site_id="US2#Zona.Futbol.us2" lang="en" xmltv_id="S4117">Zona Futbol</channel>
+  <channel site="epgshare01.online" site_id="US2#HITN.us2" lang="en" xmltv_id="S4119">HITN</channel>
+  <channel site="epgshare01.online" site_id="US2#Estrella.TV.us2" lang="en" xmltv_id="S4126">Estrella TV</channel>
+  <channel site="epgshare01.online" site_id="US2#Mega.TV.HD.us2" lang="en" xmltv_id="S4132">Mega TV HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Antena.3.Internacional.us2" lang="en" xmltv_id="S4135">Antena 3 Internacional</channel>
+  <channel site="epgshare01.online" site_id="US2#Cine.Mexicano.US.Feed.us2" lang="en" xmltv_id="S4141">Cine Mexicano US Feed</channel>
+  <channel site="epgshare01.online" site_id="US2#TUDN.us2" lang="en" xmltv_id="S4179">TUDN</channel>
 </channels>
