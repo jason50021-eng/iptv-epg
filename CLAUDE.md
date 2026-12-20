@@ -49,6 +49,11 @@ TiviMate guide URL: https://raw.githubusercontent.com/jason50021-eng/iptv-epg/gu
   epg_ripper_<TAG>.txt lists and EPGSHARE_TAGS in match.py names the files; iptv-org's epgshare lists are stale), directv.com, tvinsider.com, tvguide.com, i.mjh.nz (Pluto/Samsung/Roku/Plex/PBS),
   plex.tv, pluto.tv, xumo.tv, distro.tv.
 - Do NOT use from GitHub: tvtv.us and streamingtvguides.com return nothing.
+- tvpassport.com (Dec 13 2026 on): answers 429 "too many requests" to ~80-90% of requests from GitHub. Slowing it
+  down (1 connection, 1 s delay) was tried Dec 20 and did not help, so it was undone. ~50 channels only tvpassport
+  carries (NBC Seattle KING, WGN 9, UP TV, GAC Family, PBS Kids, Revolt, beIN Sports 3-8...) are blank meanwhile.
+- events.py remembers the start it worked out for each game name in `<!-- ev-start ... -->` comments in the guide,
+  so a finished Saturday game still named on a slot Sunday morning is not moved to Sunday.
 - ontvtonight lists each market in local time but its grabber reads times as Eastern (Pacific stations 3h early).
   build.py calibrate_lineups() compares ontvtonight against tvpassport per market lineup and shifts it; it needs
   sources/index.json (written by gen.py). The shift per market is printed in status.txt.
