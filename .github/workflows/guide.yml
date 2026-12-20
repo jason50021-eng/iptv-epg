@@ -72,6 +72,7 @@ jobs:
       - name: Save matching to main
         if: success()
         run: |
+          git config user.name guide-bot && git config user.email guide-bot@users.noreply.github.com
           git add mapping.json sources manual-fixes.txt no-guide.txt channels.json
           git -c user.name=guide-bot -c user.email=guide-bot@users.noreply.github.com commit -q -m "matching $(date -u +%F)" || exit 0
           git pull -q --rebase --autostash origin main || true
@@ -88,7 +89,9 @@ jobs:
       matrix:
         include:
           - group: tvpassport
-            args: --days=4 --maxConnections=5
+            # Dec 20 2026: tvpassport answers "429 too many requests" to ~90% of requests at 5 connections
+            # (since Dec 13), so grab it slowly. Takes 1-2 hours; the previous guide stays up meanwhile.
+            args: --days=4 --maxConnections=1 --delay=1000
           - group: ontvtonight
             args: --days=4 --maxConnections=2
           - group: other
@@ -177,6 +180,7 @@ jobs:
       - name: Save run status (also keeps the daily schedule active)
         run: |
           date -u '+Last run: %F %H:%M UTC' | cat - status.txt > status.tmp && mv status.tmp status.txt
+          git config user.name guide-bot && git config user.email guide-bot@users.noreply.github.com
           git add status.txt report.md
           git -c user.name=guide-bot -c user.email=guide-bot@users.noreply.github.com commit -q -m "status $(date -u +%F)" || exit 0
           git pull -q --rebase --autostash origin main || true

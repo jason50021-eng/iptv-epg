@@ -3,6 +3,24 @@
 Each change lists what it does, what we expected, and how to undo it.
 Restore points are git branches; see "Safety and rollback" in CLAUDE.md.
 
+## 2026-12-20 (Sunday check): tvpassport slowed down, status saving fixed, game day fix
+Why (tvpassport): since the Dec 13 build, tvpassport.com answers "429 too many requests" to about 90% of
+requests (about 4,400 of 4,932 per night, was 4). Other sources covered most channels, but about 50 channels that
+only tvpassport carries had no listings (NBC Seattle KING, WGN 9 Chicago, UP TV, GAC Family, PBS Kids, Revolt,
+beIN Sports 3-8, True Crime Network...), and many others lost descriptions/artwork.
+What changed (guide.yml): tvpassport grab uses 1 connection with a 1 second delay (was 5 connections, no delay).
+The grab now takes much longer; the previous guide stays up until the new one is published.
+Why (status): since Dec 18 status.txt/report.md were not saved ("status not saved"): when main had moved on,
+`git pull --rebase` failed with "empty ident name" (the bot name was only given to `git commit`).
+What changed (guide.yml): set the bot's git name/email before committing in the match and publish jobs.
+Why (games): Saturday NFL games (Seahawks at Eagles 5 PM, Bears at Bills 8 PM, Dec 19) were still on NFL Sunday
+705/706 on Sunday morning. Names have only a clock time, so 705 was re-dated to Sunday 5 PM ("Up next").
+What changed (events.py): the start worked out for a game name is remembered (an XML comment in the guide) and
+kept while the name stays the same; a newly posted name prefers a day whose game is not over yet.
+Expected: more channels with listings after the next build; status.txt/report.md updated daily again; game
+channels no longer move a finished game to the next day.
+To undo: `git revert` the commit(s) on main, then run "Build TV guide".
+
 ## 2026-12-12 (4:15 PM CT): IFC day-late fix finished, EPIX channels un-swapped
 Restore point before this change: `restore-code-2026-12-12-1606` / `restore-guide-2026-12-12-1606`
 (Showcase fixed, IFC still a day late). The one before all of today's changes: `restore-code-2026-12-12-1536`.
