@@ -89,9 +89,9 @@ jobs:
       matrix:
         include:
           - group: tvpassport
-            # Dec 20 2026: tvpassport answers "429 too many requests" to ~90% of requests at 5 connections
-            # (since Dec 13), so grab it slowly. Takes 1-2 hours; the previous guide stays up meanwhile.
-            args: --days=4 --maxConnections=1 --delay=1000
+            # Since Dec 13 2026 tvpassport answers "429 too many requests" to ~90% of requests. Tried 1 connection
+            # with a 1 s delay on Dec 20: 1.5 hours and still ~77% refused, so it is not about speed. Back to 5.
+            args: --days=4 --maxConnections=5
           - group: ontvtonight
             args: --days=4 --maxConnections=2
           - group: other
