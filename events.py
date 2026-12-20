@@ -70,17 +70,27 @@ def length_for(slot):
     return 180
 
 
-def pick_day(clock, tz, now):
-    """Names carry a clock time but no date: use the day that puts the start nearest to now (-8h..+20h)."""
+def pick_day(clock, tz, now, minutes=180):
+    """Names carry a clock time but no date: use the day that puts the start nearest to now (-8h..+20h),
+    preferring a day whose game is not over yet (a newly posted name is an upcoming or live game)."""
     local_now = now.astimezone(tz)
     best = None
     for delta in (-1, 0, 1):
         day = (local_now + datetime.timedelta(days=delta)).date()
         start = datetime.datetime.combine(day, clock, tzinfo=tz)
         diff = (start - now).total_seconds() / 3600
-        if -8 <= diff <= 20 and (best is None or abs(diff) < abs((best - now).total_seconds() / 3600)):
-            best = start
-    return best
+        if not -8 <= diff <= 20:
+            continue
+        key = (start + datetime.timedelta(minutes=minutes) <= now, abs(diff))
+        if best is None or key < best[0]:
+            best = (key, start)
+    return best and best[1]
+
+
+def name_key(name):
+    """Short key for a game channel name (stored with its start time in a guide comment)."""
+    import hashlib
+    return hashlib.sha1(name.encode('utf-8')).hexdigest()[:16]
 
 
 def dated(now, month, day, hh, mm, ampm, tzname):
@@ -98,8 +108,8 @@ def dated(now, month, day, hh, mm, ampm, tzname):
     return best
 
 
-def parse(rest, now):
-    """Return (title, start datetime or None)."""
+def parse(rest, now, known=None, minutes=180):
+    """Return (title, start datetime or None). known: start already worked out for this name on an earlier run."""
     rest = html.unescape(rest).strip()
     if not rest:
         return None, None
@@ -130,7 +140,12 @@ def parse(rest, now):
         if m.group(3).lower() == 'pm':
             h += 12
         tz = ZoneInfo(TZS.get((m.group(4) or 'ET').upper(), 'America/New_York'))
-        start = pick_day(datetime.time(h, mi), tz, now)
+        start = pick_day(datetime.time(h, mi), tz, now, minutes)
+        # same name as on earlier runs: keep the day worked out when it was first posted (Dec 20 2026: Saturday
+        # games still listed on Sunday morning were moved to Sunday afternoon)
+        if known and known.astimezone(tz).time().replace(second=0) == datetime.time(h, mi) \
+                and abs(known - now) < datetime.timedelta(hours=36):
+            start = known
         return rest[:m.start()].strip(), start
     return rest, None
 
@@ -151,9 +166,11 @@ def slot_of(name, group):
     return None
 
 
-def build_events(streams, now, groups=None):
-    """Return [(cid, name, [(start, stop, title, desc), ...])] with a listing for every game slot."""
+def build_events(streams, now, groups=None, known=None):
+    """Return [(cid, name, [(start, stop, title, desc), ...])] with a listing for every game slot.
+    known: {name_key(name): start} from earlier runs; starts worked out now are added to it."""
     groups = groups or {}
+    known = {} if known is None else known
     out, seen = [], set()
     hour = now.replace(minute=0, second=0, microsecond=0)
     day_end = hour + datetime.timedelta(hours=24)
@@ -170,7 +187,9 @@ def build_events(streams, now, groups=None):
                 n += 1
             cid = f'{cid[:-3]}-{n}.ev'
         seen.add(cid)
-        title, start = parse(rest, now)
+        title, start = parse(rest, now, known.get(name_key(name)), length_for(slot))
+        if start is not None:
+            known[name_key(name)] = start
         blocks = []
         if not title:
             blocks.append((hour - datetime.timedelta(hours=1), day_end, 'No event scheduled',
@@ -218,7 +237,26 @@ def read_guide(path):
     return keep_ch, keep_pr, ev
 
 
-def merge(guide, slots, history=None):
+START_NOTE = re.compile(r'<!-- ev-start ([0-9a-f]{16}) (\d{8}T\d{4}Z) -->')
+
+
+def read_starts(path):
+    """{name_key: start} from the ev-start comments of an existing guide."""
+    out = {}
+    if path and os.path.exists(path) and os.path.getsize(path):
+        try:
+            with gzip.open(path, 'rt', encoding='utf-8') as f:
+                for line in f:
+                    if line.startswith('  <!-- ev-start'):
+                        m = START_NOTE.search(line)
+                        if m:
+                            out[m.group(1)] = datetime.datetime.strptime(m.group(2), '%Y%m%dT%H%MZ').replace(tzinfo=UTC)
+        except (OSError, EOFError, ValueError):
+            pass
+    return out
+
+
+def merge(guide, slots, history=None, known=None):
     keep_ch, keep_pr, ev = read_guide(guide)
     if history:
         ev = {**read_guide(history)[2], **ev}
@@ -253,6 +291,10 @@ def merge(guide, slots, history=None):
         for s_ in keep_pr:
             f.write('  ' + s_ + '\n')
         f.writelines(progs)
+        now = datetime.datetime.now(UTC)
+        for k, t in sorted((known or {}).items()):  # start times per game name, for the next run
+            if abs(t - now) < datetime.timedelta(hours=36):
+                f.write(f'  <!-- ev-start {k} {t.astimezone(UTC):%Y%m%dT%H%MZ} -->\n')
         f.write('</tv>\n')
     os.replace(tmp, guide)
     print(f'kept {len(keep_ch)} channels; game slots with a listing: {len(slots) - dropped}, '
@@ -283,9 +325,10 @@ if __name__ == '__main__':
             groups = {str(c['category_id']): c['category_name'] for c in fetch_streams('get_live_categories')}
         except Exception as e:  # without group names only "USA ..." slots are recognised, as before
             print(f'could not read channel groups from provider: {type(e).__name__}')
-    slots = build_events(streams, now, groups)
+    known = {**read_starts(arg('--history')), **read_starts(guide)}
+    slots = build_events(streams, now, groups, known)
     for cid, name, blocks in slots:
         for s_, e_, t, d in blocks:
             if not t.startswith(('Up next', 'Ended', 'No event')) and s_ > now - datetime.timedelta(hours=4):
                 print(f'  {s_.astimezone(CT):%a %-I:%M %p} {cid:24} {t}')
-    merge(guide, slots, arg('--history'))
+    merge(guide, slots, arg('--history'), known)
