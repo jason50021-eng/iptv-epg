@@ -34,6 +34,8 @@ TZS = {'ET': 'America/New_York', 'EDT': 'America/New_York', 'EST': 'America/New_
        'MT': 'America/Denver', 'MDT': 'America/Denver', 'MST': 'America/Denver',
        'PT': 'America/Los_Angeles', 'PDT': 'America/Los_Angeles', 'PST': 'America/Los_Angeles'}
 SLOT = re.compile(r'^(USA\s+[^:]{0,40}?(?:\d{1,3}|Night))\s*:\s*(.*)$')
+# Empty slot whose name has lost its colon (Dec 20 2026: 'USA NFL Sunday 716'): still a game slot, no event
+BARE_SLOT = re.compile(r'^(USA\s+(?:NFL Sunday|NBA|WNBA|NHL|MLB|NCAAF|NCAAB|ESPN\+)\s+\d{1,3})\s*$')
 ANY_SLOT = re.compile(r'^([^:|]{1,45}?\d{1,3})\s*:\s*(.*)$')
 # Groups whose numbered channels are game slots even without a "USA" prefix (Game Channels Update, Nov 7)
 GAME_GROUPS = re.compile(r'^(PPV|Pay Per View|ESPN Events|Soccer Special|USA (NFL|NCAAF|NBA|WNBA|MLB|NHL)|'
@@ -159,6 +161,9 @@ def slot_of(name, group):
     m = SLOT.match(name)
     if m:
         return m.group(1).strip(), m.group(2)
+    m = BARE_SLOT.match(name)
+    if m:
+        return m.group(1).strip(), ''
     if GAME_GROUPS.match(group or ''):
         m = ANY_SLOT.match(name)
         if m:

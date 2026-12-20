@@ -23,6 +23,9 @@ To undo: `git revert` the commit(s) on main, then run "Build TV guide".
 Result (tvpassport): the slow grab took 1.5 hours and 3,806 of 4,932 requests still failed; channels with data went
 1896 -> 1891. Reverted the same day to 5 connections (the status and game fixes stay). tvpassport seems to block
 GitHub's servers no matter the speed; the ~50 tvpassport-only channels stay blank until it lets us back in.
+Also (events.py): the provider renamed empty slot 716 to "USA NFL Sunday 716" (no colon), so it had no listing.
+Names like "USA NFL Sunday 716" / "USA NBA 05" with nothing after them now count as empty game slots
+("No event scheduled"). Undo: `git revert` that commit, then run "Update game listings".
 
 ## 2026-12-12 (4:15 PM CT): IFC day-late fix finished, EPIX channels un-swapped
 Restore point before this change: `restore-code-2026-12-12-1606` / `restore-guide-2026-12-12-1606`
