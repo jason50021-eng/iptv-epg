@@ -3665,7 +3665,7 @@
   ]
  },
  {
-  "id": "abc7kvii.us",
+  "id": "abc-7-kvii-amarillo.jm",
   "name": "USA ABC 7 KVII Amarillo",
   "shift": 0,
   "src": [
@@ -3863,7 +3863,7 @@
   ]
  },
  {
-  "id": "abc-9-wtvc-chattanooga.jm",
+  "id": "abcwbbj.us",
   "name": "USA ABC 9 WTVC Chattanooga",
   "shift": 0,
   "src": [
@@ -4949,14 +4949,6 @@
   ]
  },
  {
-  "id": "bein-sports-6-hd.jm",
-  "name": "USA BeIN SPORTS 6 HD",
-  "shift": 0,
-  "src": [
-   "S4045"
-  ]
- },
- {
   "id": "beinsports8.us",
   "name": "USA BeIN SPORTS 8 HD",
   "shift": 0,
@@ -5715,7 +5707,7 @@
   ]
  },
  {
-  "id": "cbs-2-kboi-boise.jm",
+  "id": "cbs2kboi.us",
   "name": "USA CBS 2 KBOI BOISE",
   "shift": 0,
   "src": [
@@ -9793,16 +9785,6 @@
   ]
  },
  {
-  "id": "fox-59-wxin-indianapolis.jm",
-  "name": "USA FOX 59 WXIN INDIANAPOLIS",
-  "shift": 0,
-  "src": [
-   "S2444",
-   "S2445",
-   "S2446"
-  ]
- },
- {
   "id": "fox6wbrc.us",
   "name": "USA FOX 6 WBRC BIRMINGHAM",
   "shift": 0,
@@ -10650,7 +10632,7 @@
   ]
  },
  {
-  "id": "fox-krqe-albuquerque.jm",
+  "id": "fox13krqe.us",
   "name": "USA Fox KRQE Albuquerque",
   "shift": 0,
   "src": [
@@ -13474,16 +13456,6 @@
   ]
  },
  {
-  "id": "nbc-4-wsmv-nashville.jm",
-  "name": "USA NBC 4 WSMV NASHVILLE",
-  "shift": 0,
-  "src": [
-   "S2655",
-   "S2656",
-   "S2657"
-  ]
- },
- {
   "id": "nbc40wnky.us",
   "name": "USA NBC 40 (WNKY) Bowling Green",
   "shift": 0,
@@ -13916,17 +13888,7 @@
   ]
  },
  {
-  "id": "nbc-8-wood-grand-rapids-kalamazoo.jm",
-  "name": "USA NBC 8 WOOD GRAND RAPIDS/KALAMAZOO",
-  "shift": 0,
-  "src": [
-   "S2605",
-   "S2606",
-   "S2607"
-  ]
- },
- {
-  "id": "nbc-8-wood-grand-rapids.jm",
+  "id": "nbc8wood.us",
   "name": "USA NBC 8 WOOD Grand Rapids",
   "shift": 0,
   "src": [
@@ -14319,7 +14281,7 @@
   ]
  },
  {
-  "id": "nbc-sport-network.jm",
+  "id": "360northanchorage.us",
   "name": "USA NBC Sport Network",
   "shift": 0,
   "src": [
@@ -17585,7 +17547,7 @@
   ]
  },
  {
-  "id": "the-movie-channel-xtra.jm",
+  "id": "tmcxtra.us",
   "name": "USA The Movie Channel Xtra",
   "shift": 0,
   "src": [
