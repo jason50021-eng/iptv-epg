@@ -1,11 +1,15 @@
-# Guide report, 2026-12-20 14:54 UTC
+# Guide report, 2026-12-21 18:12 UTC
 
-US channels (not counting game channels): 2579. With listings tonight: 2233.
-Since last night: 0 lost their listings, 4 gained listings.
+US channels (not counting game channels): 2590. With listings tonight: 2239.
+Since last night: 5 lost their listings, 0 gained listings.
 
-## Lost listings since last night (0)
+## Lost listings since last night (5)
 
-- none
+- USA Discovery West*
+- USA E! Entertainment West
+- USA HGTV West*
+- USA Revolt
+- USA UP TV
 
 ## New channels with no listings (0)
 
