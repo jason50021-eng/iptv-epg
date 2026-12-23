@@ -3,6 +3,24 @@
 Each change lists what it does, what we expected, and how to undo it.
 Restore points are git branches; see "Safety and rollback" in CLAUDE.md.
 
+## 2026-12-22 (7:12 PM CT): History West and History East UHD listings were one day late
+Restore point before this change: `restore-code-2026-12-22-1912` / `restore-guide-2026-12-22-1912`.
+State it holds: everything through the Dec 20 Sunday check; Showcase, IFC and EPIX fixes working; "USA History Channel"
+correct; History West and History East UHD still one day late.
+Why: Jason saw The Curse of Oak Island on "USA History West" while the guide said American Godfathers: The Five Families
+(Monday night's lineup). TV Insider's Dec 22 schedule matches what our guide had on Dec 23 for both channels.
+Same ontvtonight bug as Showcase and IFC.
+Feed check: Jason compared "USA History West" with "USA History Channel" on screen at 7:08 PM CT and they appear to be the
+same, so the provider's "West" stream is the East feed. No 3-hour shift.
+What changed (build.py DAY_LATE_CHANNELS): added history-west.jm and history-east-uhd.jm (24 hours back). The same move was
+applied directly to tonight's published guide so it did not have to wait for the nightly build.
+Expected: both channels match "USA History Channel" (Dec 22: Work to the Bone 7 PM, On the Button 8 PM CT). No other
+channel changes.
+Watch: if the stream becomes a true West feed, set a +3h shift for it. If ontvtonight fixes its dates, these two will
+show yesterday's schedule: remove them from the list.
+To undo: `git revert` this commit on main, then run "Build TV guide" (or, for the guide file alone, push
+restore-guide-2026-12-22-1912 to `guide`; the next nightly build uses the code on main).
+
 ## 2026-12-20 (Sunday check): tvpassport slowed down, status saving fixed, game day fix
 Why (tvpassport): since the Dec 13 build, tvpassport.com answers "429 too many requests" to about 90% of
 requests (about 4,400 of 4,932 per night, was 4). Other sources covered most channels, but about 50 channels that

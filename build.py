@@ -129,6 +129,8 @@ def calibrate_lineups(mapping, progs, index):
 DAY_LATE_CHANNELS = {
     'showtimeshowcase.us',        # USA Showtime Showcase*
     'independentfilmchannel.us',  # USA IFC
+    'history-west.jm',            # USA History West (stream is really the East feed, Dec 22 2026: no 3h shift)
+    'history-east-uhd.jm',        # USA History East UHD
 }
 
 

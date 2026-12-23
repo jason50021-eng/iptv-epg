@@ -91,6 +91,8 @@ TiviMate guide URL: https://raw.githubusercontent.com/jason50021-eng/iptv-epg/gu
   Add a guide id there if another channel shows tomorrow's schedule today.
 - Restore points Dec 12 2026: `restore-*-2026-12-12-1536` (before all that day's changes) and `restore-*-2026-12-12-1606`
   (before the IFC finish and the EPIX swap).
+- Restore point Dec 22 2026: `restore-*-2026-12-22-1912` (before the History West / History East UHD day-late fix).
+- Known provider oddity (Dec 22 2026): "USA History West" streams the East feed, so its listings get no 3h shift.
 - Known provider oddity (Dec 12 2026): "EPIX Hits LHD"/"Epix Hits UHD" stream MGM+ Marquee and "EPIX2" streams MGM+ Hits;
   MANUAL in match.py follows the streams. If the provider fixes them, remove those lines and log it.
 - Never weaken the publish guard in build.py or the 10% guard in the match job.
