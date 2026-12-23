@@ -3,6 +3,25 @@
 Each change lists what it does, what we expected, and how to undo it.
 Restore points are git branches; see "Safety and rollback" in CLAUDE.md.
 
+## 2026-12-22 (9:40 PM CT): self-checking guide, extra sources, "If this freezes" line
+Restore point before this change: `restore-code-2026-12-22-2058` / `restore-guide-2026-12-22-2058`.
+State it holds: whole-guide time fix live, 0 known wrong local stations, 54 matched channels blank. Known good.
+Why: every past failure came from trusting one website. Jason wanted the guide to check itself, not be fixed channel by channel.
+What changed:
+- extra_grab.py (new) + "extra" job: the provider's own guide, epg.pw and open-epg.com (its page allows one download a day
+  per file; do not run it often). epg.pw's times are 8 hours late; each site's clock is measured nightly, and a site whose
+  clock cannot be confirmed on 80% of shared channels is not used.
+- selfcheck.py (new): one vote per website; blanks filled from the extra guides, last night's guide, the East feed or the
+  network's own schedule; tripwires (Monday Night Football only on Monday...); the "If this freezes" line.
+- gate.py (new): holds the guide back (exit 3, the run shows as failed) when too many local stations are wrong or too many
+  channels are voted down. The last good guide stays up. Numbers of the last good night: matching/last-good.json.
+- AUTO_SWITCH = False in selfcheck.py: outvoted channels are only reported. Turn on after a week of good reports.
+- matching/gen.py asks tvpassport only for channels nothing else covers (59, was 1,233). It answered again.
+- Movie titles with a year now match the same title without one; doubled entries removed.
+Tested on the test-guide branch: channels with listings 2,244 -> 2,341, none lost, 0 wrong locals. The guide of 7:29 PM
+replayed through the check was held back (462 wrong stations).
+To undo: revert the merge on main and run "Build TV guide" (or push restore-guide-2026-12-22-2058 to `guide` for the file alone).
+
 ## 2026-12-22 (7:29 PM CT): whole-guide time fix (a day late and an hour or more early)
 Restore point before this change: `restore-code-2026-12-22-1929` / `restore-guide-2026-12-22-1929`.
 State it holds: History West / East UHD fixed by hand; hundreds of local stations still a day late and/or 1-3 hours early.

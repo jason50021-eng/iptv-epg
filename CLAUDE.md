@@ -64,6 +64,14 @@ TiviMate guide URL: https://raw.githubusercontent.com/jason50021-eng/iptv-epg/gu
 - Samsung TV Plus (i.mjh.nz) only publishes a few hours ahead, and some sources skip a day. build.py picks, per
   channel, the source covering the most hours from 3h ago to 3 days ahead (earlier sources win when within 15%).
 
+## Self-check (selfcheck.py, gate.py, Dec 22 2026)
+- report.md "Self-check": passed or HELD BACK, votes, voted-down channels, blanks filled, each website's record, source trouble.
+- Held back = the publish job fails on purpose and the old guide stays. Find the cause first; do not loosen the limits to get it out.
+- Outvoted channels are reported only while AUTO_SWITCH is False. After a week of good reports (from Dec 30 2026), show Jason
+  the voted-down list and ask before turning it on.
+- extra_grab.py must never print a URL (it holds the provider login). open-epg allows few downloads a day: do not rebuild often.
+- Jason does not want repeat-airing notes, a worth-watching text, a game finder, or AI watching the streams.
+
 ## Fixing a channel
 1. Find why it is blank: is it in `no-guide.txt` (no match) or matched but empty (check `status.txt`)?
 2. Renamed network (e.g. EPIX -> MGM+): add to ALIAS in `matching/match.py`. Provider names that no source
@@ -88,6 +96,7 @@ TiviMate guide URL: https://raw.githubusercontent.com/jason50021-eng/iptv-epg/gu
   live session. The Sunday weekly check still fixes automatically (he wants that) and reports after.
 - To undo a bad code change: `git revert` the commit on main and rerun the build.
 - Restore point Dec 22 2026: `restore-*-2026-12-22-1929` (before the whole-guide time fix).
+- Restore point Dec 22 2026, known good: `restore-*-2026-12-22-2058` (before the self-checking guide).
 - Restore points Dec 12 2026: `restore-*-2026-12-12-1536` (before all that day's changes) and `restore-*-2026-12-12-1606`
   (before the IFC finish and the EPIX swap).
 - Restore point Dec 22 2026: `restore-*-2026-12-22-1912` (before the History West / History East UHD day-late fix).
