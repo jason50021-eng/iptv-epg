@@ -3,6 +3,32 @@
 Each change lists what it does, what we expected, and how to undo it.
 Restore points are git branches; see "Safety and rollback" in CLAUDE.md.
 
+## 2026-12-22 (7:29 PM CT): whole-guide time fix (a day late and an hour or more early)
+Restore point before this change: `restore-code-2026-12-22-1929` / `restore-guide-2026-12-22-1929`.
+State it holds: History West / East UHD fixed by hand; hundreds of local stations still a day late and/or 1-3 hours early.
+Why: Jason saw Monday Night Football (Dec 21, 7:15 PM CT) listed on KTBS Dec 22 at 6:15 PM CT. Two causes, one source:
+1. Day: a page on ontvtonight.com often opens with the show from the evening before ("10:50 pm 2026-12-21" on the Dec 22
+   page). iptv-org's grabber dates that row Dec 22 and everything after it Dec 23. This was also the real cause of the
+   Showcase, IFC (Dec 12) and History (Dec 22) problems.
+2. Hours: ontvtonight times are local and were corrected only by comparing with tvpassport, which has blocked us since
+   Dec 13. Corrections fell from 345 stations to 5.
+What changed:
+- grab-fixes/ontvtonight.py (new): corrects the dates in the grabber before it runs. Changes nothing if iptv-org
+  changes the grabber.
+- build.py fix_ontvtonight_times (replaces calibrate_lineups): compares each station with every other site, not only
+  tvpassport; remembers the hours in matching/ontvtonight-offsets.json; West cable feeds nothing can confirm get +3h;
+  moves a station back a day if it is still clearly a day off.
+- build.py DAY_LATE_CHANNELS removed (Showcase, IFC, History): the cause is fixed, so moving them again would be wrong.
+- build.py drop_wrong_sources (new): ignores a source with another station's shows. Found: tvpassport's "USA Network" is
+  KMPT, a Korean pop channel.
+- audit.py (new): daily check of ABC/NBC/CBS/FOX stations against their network, added to report.md.
+- guide.yml: "test" option builds to the test-guide branch and leaves the live guide alone.
+Tested on a full test build: confirmed wrong local stations 292 -> 0, 946 match their network, 83 could not be checked;
+no channel lost listings. IFC, The Movie Channel, HDNet Movies, Paramount, truTV, USA and ABC checked against TV Insider/abc.com.
+Not confirmed (only one source, no way to check from here): AMC, CMT, HBO Movies, MTV2, Oxygen, POP, Smithsonian, Travel
+and VH1 West are listed as true West feeds (+3h). If one plays the East feed, add its guide id to EAST_STREAMS in build.py.
+To undo: revert this commit on main and run "Build TV guide" (or push restore-guide-2026-12-22-1929 to `guide` for the file alone).
+
 ## 2026-12-22 (7:12 PM CT): History West and History East UHD listings were one day late
 Restore point before this change: `restore-code-2026-12-22-1912` / `restore-guide-2026-12-22-1912`.
 State it holds: everything through the Dec 20 Sunday check; Showcase, IFC and EPIX fixes working; "USA History Channel"

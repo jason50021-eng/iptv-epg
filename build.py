@@ -91,64 +91,122 @@ def load_programmes(paths):
     return progs
 
 
-def calibrate_lineups(mapping, progs, index):
-    """ontvtonight lists each market in its local time but the grabber reads every time as Eastern, so a Pacific
-    station comes out 3 hours early. For each ontvtonight market lineup, compare its stations against tvpassport
-    (which is right) and find the hour offset where the shows line up; then shift that lineup's programmes."""
-    votes = collections.defaultdict(collections.Counter)
+REFERENCES = ('tvpassport.com', 'epgshare01.online', 'directv.com', 'tvinsider.com', 'tvguide.com')  # right times
+OFFSETS = os.path.join(HERE, 'matching', 'ontvtonight-offsets.json')
+# Channels whose stream does not follow their name: no West shift (Jason compared the screens, Dec 22 2026)
+EAST_STREAMS = {'history-west.jm'}  # "USA History West" plays the East feed
+
+
+def when(value):
+    t = datetime.datetime.strptime(value[:14], FMT)
+    z = value[15:]
+    return t - datetime.timedelta(hours=int(z[:3]), minutes=int(z[0] + z[3:5])) if len(z) == 5 else t
+
+
+def slots(els):
+    """(short title, UTC start) of every show, so listings from different sites can be compared."""
+    clean = lambda t: re.sub(r'^(live|new)', '', re.sub(r'\(\d{4}\)|\W+', '', (t or '').lower()))[:16]
+    return {(clean(e.findtext('title')), when(e.get('start'))) for e in els}
+
+
+def matches(a, b, h):
+    """How many of a's shows, moved h hours, are in b; and how many of them fall in the time b covers."""
+    lo, hi = min(t for _, t in b), max(t for _, t in b)
+    moved = [(n, t + datetime.timedelta(hours=h)) for n, t in a]
+    moved = [x for x in moved if lo <= x[1] <= hi]
+    return sum(x in b for x in moved), len(moved)
+
+
+def fix_ontvtonight_times(mapping, progs, index):
+    """ontvtonight lists each station in its local time but the grabber reads every time as Eastern, so a Central
+    station comes out 1 hour early and a Pacific one 3 hours. Each station is compared with every other site that
+    has it (not just tvpassport, which has blocked us since Dec 13 2026) to find its hours. Stations no other site
+    can confirm tonight use the hours saved from an earlier build; West cable feeds without either get +3h.
+    Also a safety net: a station whose listings are clearly one day off (grab-fixes/ontvtonight.py stopped working)
+    is moved back a day."""
+    saved = json.load(open(OFFSETS)) if os.path.exists(OFFSETS) else {}
+    cache, hours, days, how = {}, {}, {}, collections.Counter()
+    get = lambda k: cache.setdefault(k, slots(progs[k]))
     for m in mapping:
-        tp = [k for k in m['src'] if index.get(k, [''])[0] == 'tvpassport.com' and progs.get(k)]
-        ot = [k for k in m['src'] if index.get(k, [''])[0] == 'ontvtonight.com' and progs.get(k)]
-        if not tp or not ot:
-            continue
-        ref = {(e.findtext('title'), e.get('start')[:12]) for e in progs[tp[0]]}
-        counts = {h: sum((e.findtext('title'), shift_time(e.get('start'), h * 60)[:12]) in ref for e in progs[ot[0]])
-                  for h in range(-1, 7)}  # real US offsets from Eastern: Atlantic -1 ... Hawaii +5/+6
-        best = max(counts, key=lambda h: (counts[h], -abs(h)))  # ties go to the smaller shift
-        n0 = counts[0]
-        # only trust a clear winner: shows that repeat every hour match at many shifts
-        if best != 0 and counts[best] >= 3 and counts[best] >= n0 + 2:
-            votes[index[ot[0]][1].split('/')[0]][best] += 1
-        elif n0 >= 3:
-            votes[index[ot[0]][1].split('/')[0]][0] += 1
-    shifts = {lu: c.most_common(1)[0][0] for lu, c in votes.items() if c.most_common(1)[0][0] != 0}
-    for k, (site, site_id, _) in index.items():
-        h = shifts.get(site_id.split('/')[0]) if site == 'ontvtonight.com' else None
-        if h and progs.get(k):
+        for k in m['src']:
+            site, site_id, name = index.get(k) or ('', '', '')
+            if site != 'ontvtonight.com' or k in hours or not progs.get(k):
+                continue
+            best = None
+            for r in m['src']:
+                if (index.get(r) or [''])[0] not in REFERENCES or not progs.get(r):
+                    continue
+                n = {h: matches(get(k), get(r), h)[0] for h in range(-1, 7)}  # Atlantic -1 ... Hawaii +5/+6
+                top = sorted(n.values(), reverse=True)
+                h = max(n, key=lambda x: (n[x], -abs(x)))
+                if top[0] >= 5 and top[0] >= 1.2 * top[1] and (best is None or top[0] > best[1]):
+                    best = (h, top[0], r)
+                # one day off?
+                for x in n:
+                    for d in (-24, 24):
+                        hit, of = matches(get(k), get(r), x + d)
+                        ref_hit, ref_of = matches(get(k), get(r), h)
+                        if hit >= 12 and of and ref_of and hit / of > ref_hit / ref_of + .25 \
+                                and (k not in days or hit > days[k][1]):
+                            days[k] = (x + d, hit)
+            if k in days:
+                hours[k] = days[k][0]
+                how['a day off'] += 1
+            elif best:
+                hours[k] = best[0]
+                saved[site_id] = best[0]
+                how['checked'] += 1
+            elif site_id in saved:
+                hours[k] = saved[site_id]
+                how['saved'] += 1
+            else:
+                hours[k] = 3 if re.search(r'\b(west|pacific)\b', name, re.I) else 0
+                how['west' if hours[k] else 'not confirmed'] += 1
+            if m['id'] in EAST_STREAMS:
+                hours[k] = 0
+    for k, h in hours.items():
+        if h:
             for e in progs[k]:
                 e.set('start', shift_time(e.get('start'), h * 60))
                 if e.get('stop'):
                     e.set('stop', shift_time(e.get('stop'), h * 60))
-    return shifts
+    with open(OFFSETS, 'w') as f:
+        json.dump(dict(sorted(saved.items())), f, indent=0)
+    return hours, how
 
 
-# Channels whose listings come out exactly one day late (found Dec 12 2026: the guide showed tomorrow's schedule
-# today; checked against TV Insider, ontvtonight's own page and the screen). Keyed by our guide id (mapping.json "id").
-# All of the channel's sources move back 24 hours; pick_source then takes the one that covers furthest ahead, which is
-# a late source after its fix (a source that was already right ends a day early after the move, so it loses).
-DAY_LATE_CHANNELS = {
-    'showtimeshowcase.us',        # USA Showtime Showcase*
-    'independentfilmchannel.us',  # USA IFC
-    'history-west.jm',            # USA History West (stream is really the East feed, Dec 22 2026: no 3h shift)
-    'history-east-uhd.jm',        # USA History East UHD
-}
+# Listings of another station under the right name: tvpassport's "USA Network" entry is KMPT, a Korean pop channel
+BAD_SOURCES = ('KMPT-TV6',)
 
 
-def fix_day_late(mapping, progs, index):
-    fixed, done = [], set()
+def drop_wrong_sources(mapping, progs, index):
+    """Forget a source whose shows match none of the channel's other sources when at least two of those agree with
+    each other (it carries another station's listings), and the known BAD_SOURCES. Returns what was dropped."""
+    dropped, cache = [], {}
+    get = lambda k: cache.setdefault(k, slots(progs[k]))
+
+    def agree(a, b):
+        best = 0
+        for h in range(-1, 7):
+            hit, of = matches(get(a), get(b), h)
+            if of >= 8:
+                best = max(best, hit / of)
+        ta, tb = {n for n, _ in get(a)}, {n for n, _ in get(b)}
+        return max(best, len(ta & tb) / max(1, min(len(ta), len(tb))))
+
     for m in mapping:
-        if m['id'] not in DAY_LATE_CHANNELS:
-            continue
-        for k in m['src']:
-            if k in done or not progs.get(k):
-                continue
-            done.add(k)
-            for e in progs[k]:
-                e.set('start', shift_time(e.get('start'), -1440))
-                if e.get('stop'):
-                    e.set('stop', shift_time(e.get('stop'), -1440))
-            fixed.append(f"{m['name']} ({(index.get(k) or ['?'])[0]})")
-    return fixed
+        bad = {k for k in m['src'] if any(b in (index.get(k) or ['', '', ''])[2] for b in BAD_SOURCES)}
+        ks = [k for k in m['src'] if k not in bad and progs.get(k) and len(get(k)) >= 10 and len({n for n, _ in get(k)}) >= 5]
+        if len(ks) >= 3:
+            a = {(x, y): agree(x, y) for i, x in enumerate(ks) for y in ks[i + 1:]}
+            score = lambda k: max(v for p, v in a.items() if k in p)
+            odd = {k for k in ks if score(k) < .2}
+            if len(ks) - len(odd) >= 2:
+                bad |= odd
+        if bad:
+            m['src'] = [k for k in m['src'] if k not in bad]
+            dropped.append(f"{m['name']} ({', '.join(sorted((index.get(k) or ['?'])[0] for k in bad))})")
+    return dropped
 
 
 def main(out, raws):
@@ -156,11 +214,12 @@ def main(out, raws):
     progs = load_programmes(raws)
     idx_path = os.path.join(HERE, 'sources', 'index.json')
     index = json.load(open(idx_path, encoding='utf-8')) if os.path.exists(idx_path) else {}
-    fixed = fix_day_late(mapping, progs, index)
-    print(f'one-day-late fixes: {len(fixed)} ({"; ".join(fixed) or "none"})')
-    shifts = calibrate_lineups(mapping, progs, index)
-    print(f'ontvtonight market time fixes (hours): {len(shifts)} markets, '
-          + ', '.join(f'{h:+d}h x{list(shifts.values()).count(h)}' for h in sorted(set(shifts.values()))))
+    dropped = drop_wrong_sources(mapping, progs, index)
+    print(f'sources with another station\'s listings, not used: {len(dropped)} ({"; ".join(dropped) or "none"})')
+    hours, how = fix_ontvtonight_times(mapping, progs, index)
+    print(f'ontvtonight time fixes: {sum(1 for h in hours.values() if h)} of {len(hours)} stations moved ('
+          + ', '.join(f'{h:+d}h x{list(hours.values()).count(h)}' for h in sorted(set(hours.values()))) + '); '
+          + ', '.join(f'{k}: {n}' for k, n in how.items()))
     used, empty, n_prog = 0, [], 0
     cutoff = (datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) - datetime.timedelta(hours=3)).strftime(FMT)
     tmp = out + '.tmp'

@@ -54,10 +54,12 @@ TiviMate guide URL: https://raw.githubusercontent.com/jason50021-eng/iptv-epg/gu
   carries (NBC Seattle KING, WGN 9, UP TV, GAC Family, PBS Kids, Revolt, beIN Sports 3-8...) are blank meanwhile.
 - events.py remembers the start it worked out for each game name in `<!-- ev-start ... -->` comments in the guide,
   so a finished Saturday game still named on a slot Sunday morning is not moved to Sunday.
-- ontvtonight lists each market in local time but its grabber reads times as Eastern (Pacific stations 3h early).
-  build.py calibrate_lineups() compares ontvtonight against tvpassport per market lineup and shifts it; it needs
-  sources/index.json (written by gen.py). The shift per market is printed in status.txt.
-  Shifts are limited to -1h..+6h (real US offsets from Eastern) and need a clear winner over no shift.
+- ontvtonight has two faults, both corrected (Dec 22 2026): its grabber dates pages that open with last evening's show a
+  day late (grab-fixes/ontvtonight.py patches it before the grab), and its times are local but read as Eastern
+  (build.py fix_ontvtonight_times compares with all other sites; hours saved in matching/ontvtonight-offsets.json).
+  status.txt shows both; if "a day off" appears there, the grabber patch stopped working.
+- report.md "Local stations at the wrong time" (audit.py) should be 0. If not, fix the cause, not single channels.
+- Test a build without touching the live guide: run guide.yml with test=true; result and raw grabs go to `test-guide`.
 - epgshare channel names come from their IDs; run-together names (MLB-SeattleMariners) are split in epgshare_name().
 - Samsung TV Plus (i.mjh.nz) only publishes a few hours ahead, and some sources skip a day. build.py picks, per
   channel, the source covering the most hours from 3h ago to 3 days ahead (earlier sources win when within 15%).
@@ -85,10 +87,7 @@ TiviMate guide URL: https://raw.githubusercontent.com/jason50021-eng/iptv-epg/gu
 - Jason's rule: talk through planned guide changes and expected outcomes with him before making them in a
   live session. The Sunday weekly check still fixes automatically (he wants that) and reports after.
 - To undo a bad code change: `git revert` the commit on main and rerun the build.
-- One-day-late bug (Dec 12 2026): for some channels ontvtonight and tvguide.com grabs come out 24h late and then win
-  pick_source as the "furthest ahead". build.py DAY_LATE_CHANNELS lists them by guide id; fix_day_late moves those
-  sources back 24h (no check: other sites can be late too; pick_source keeps the one covering furthest ahead). The build log prints "one-day-late fixes".
-  Add a guide id there if another channel shows tomorrow's schedule today.
+- Restore point Dec 22 2026: `restore-*-2026-12-22-1929` (before the whole-guide time fix).
 - Restore points Dec 12 2026: `restore-*-2026-12-12-1536` (before all that day's changes) and `restore-*-2026-12-12-1606`
   (before the IFC finish and the EPIX swap).
 - Restore point Dec 22 2026: `restore-*-2026-12-22-1912` (before the History West / History East UHD day-late fix).
