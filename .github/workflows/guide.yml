@@ -3,13 +3,18 @@ name: Build TV guide
 on:
   schedule:
     - cron: '23 8 * * *'   # every day, 2:23 AM Central (standard time)
-  workflow_dispatch: {}      # "Run workflow" button for a manual refresh
+  workflow_dispatch:         # "Run workflow" button for a manual refresh
+    inputs:
+      test:
+        description: 'Test only: publish to the test-guide branch, leave the live guide alone'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
 concurrency:
-  group: guide
+  group: ${{ inputs.test && 'guide-test' || 'guide' }}
   cancel-in-progress: false
 
 jobs:
@@ -70,7 +75,7 @@ jobs:
             sources/
           retention-days: 3
       - name: Save matching to main
-        if: success()
+        if: success() && !inputs.test
         run: |
           git config user.name guide-bot && git config user.email guide-bot@users.noreply.github.com
           git add mapping.json sources manual-fixes.txt no-guide.txt channels.json
@@ -118,6 +123,9 @@ jobs:
         if: matrix.group != 'epgshare'
         working-directory: epg
         run: npm ci --no-audit --no-fund
+      - name: Fix the dates in the ontvtonight grabber
+        if: matrix.group == 'ontvtonight'
+        run: python3 grab-fixes/ontvtonight.py epg || echo "::warning::ontvtonight date fix not applied"
       - name: Grab ${{ matrix.group }}
         working-directory: epg
         run: |
@@ -176,8 +184,9 @@ jobs:
       - name: Publish to the "guide" branch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: bash publish.sh
+        run: bash publish.sh ${{ inputs.test && 'test-guide raw/*.xml status.txt mapping.json sources/index.json' || '' }}
       - name: Save run status (also keeps the daily schedule active)
+        if: ${{ !inputs.test }}
         run: |
           date -u '+Last run: %F %H:%M UTC' | cat - status.txt > status.tmp && mv status.tmp status.txt
           git config user.name guide-bot && git config user.email guide-bot@users.noreply.github.com
