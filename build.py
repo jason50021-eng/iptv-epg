@@ -106,7 +106,7 @@ def when(value):
 
 def slots(els):
     """(short title, UTC start) of every show, so listings from different sites can be compared."""
-    clean = lambda t: re.sub(r'^(live|new)', '', re.sub(r'\(\d{4}\)|\W+', '', (t or '').lower()))[:16]
+    clean = lambda t: re.sub(r'^(live|new)', '', re.sub(r'\s*\(\d{4}\)|\W+', '', (t or '').lower()))[:16]
     return {(clean(e.findtext('title')), when(e.get('start'))) for e in els}
 
 
@@ -294,7 +294,17 @@ def main(out, raws):
             east[S.brand(m['name'])].append(m['id'])
     offsets = json.load(open(OFFSETS))
     zone = {m['id']: S.zone(m['name'], offsets, [index[k][1] for k in m['src'] if k in index]) for m in entries}
-    span = lambda ps: [(when(e.get('start')), when(e.get('stop') or e.get('start')), e) for e in ps]
+    def span(ps):
+        """(start, stop, programme), without the doubled entries some sites give; the longer one is kept."""
+        best = {}
+        for e in ps:
+            a, b, k = when(e.get('start')), when(e.get('stop') or e.get('start')), S.key(e.findtext('title'))
+            if (a, k) not in best or b > best[a, k][1]:
+                best[a, k] = (a, b, e)
+        rows = sorted(best.values(), key=lambda x: x[0])
+        # a doubled entry can carry a stop time that runs into the next show
+        return [(a, min(b, rows[n + 1][0]) if n + 1 < len(rows) and rows[n + 1][0] > a else b, e) for n, (a, b, e) in enumerate(rows)]
+
     plans = S.master([(S.network(m['name']), zone[m['id']], span(chosen[m['id']])) for m in mapping
                       if m['id'] in chosen and S.network(m['name']) and zone[m['id']] is not None])
     for m in list(blank):
@@ -354,6 +364,8 @@ def main(out, raws):
                 continue
             used += 1
             for a, b, el in info[m['id']][3]:
+                el.set('stop', S.stamp(b))
+                el.set('start', S.stamp(a))
                 el.set('channel', m['id'])
                 add_artwork(el)
                 el.tail = None

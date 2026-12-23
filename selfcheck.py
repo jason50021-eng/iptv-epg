@@ -36,7 +36,7 @@ def stamp(t):
 
 
 def key(t):
-    return re.sub(r'^(live|new)', '', re.sub(r'\(\d{4}\)|\W+', '', re.sub(r'\bnew$', '', (t or '').lower().strip())))[:16]
+    return re.sub(r'^(live|new)', '', re.sub(r'\s*\(\d{4}\)|\W+', '', re.sub(r'\s*\bnew$', '', (t or '').lower().strip())))[:16]
 
 
 def slots(els):
@@ -334,9 +334,9 @@ def freeze(channels, twins):
             d = ET.Element('desc', lang='en')
             pos = max((n for n, c in enumerate(e) if c.tag in ('title', 'sub-title')), default=-1) + 1
             e.insert(pos, d)
-        text = re.sub(r'\s*If this freezes: [^\n]*\n?', '', d.text or '').strip()  # last night's line, if any
+        text = re.sub(r'( • )?If this freezes: [^•]*( • |$)', '', d.text or '').strip()  # last night's line, if any
         # TiviMate shows only the first lines, so on long descriptions the backup goes first
-        d.text = line if not text else f'{text}\n{line}' if len(text) <= 150 else f'{line}\n{text}'
+        d.text = line if not text else f'{text} • {line}' if len(text) <= 150 else f'{line} • {text}'
     return len(lines), total
 
 
