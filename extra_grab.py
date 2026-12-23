@@ -4,7 +4,7 @@
 Downloads three ready-made guides and keeps only the channels we have:
   provider   the IPTV provider's own guide (needs the IPTV_* secrets; no login details are written)
   epgpw      https://epg.pw/xmltv/epg_US.xml.gz
-  openepg    https://www.open-epg.com/files/unitedstates1..11.xml.gz
+  openepg    https://www.open-epg.com/files/unitedstates.xml.gz (at most once a day, 2 days of listings)
 Writes raw-extra-<name>.xml (channel ids X-<name>-1...) and extra-index.json: which of our channels each one is.
 Usage: extra_grab.py CHANNELS.json MAPPING.json OUTPUT_DIR
 """
@@ -62,19 +62,25 @@ def sources():
         q = urllib.parse.urlencode({'username': os.environ['IPTV_USER'], 'password': os.environ['IPTV_PASS']})
         yield 'provider', [f'{s}/xmltv.php?{q}'], 'TiviMate/5.1.6'
     yield 'epgpw', ['https://epg.pw/xmltv/epg_US.xml.gz'], 'iptv-epg/1.0'
-    yield 'openepg', [f'https://www.open-epg.com/files/unitedstates{i}.xml.gz' for i in range(1, 12)], 'iptv-epg/1.0'
+    yield 'openepg', ['https://www.open-epg.com/files/unitedstates.xml.gz'], 'iptv-epg/1.0'
 
 
 def main(channels, mapping, out):
     chans = json.load(open(channels, encoding='utf-8'))['channels']
     ours = json.load(open(mapping, encoding='utf-8'))
-    names = {m['name'] for m in ours}
-    wanted = [(c['name'], c.get('epg_id')) for c in chans if c['name'].startswith('USA ') or c['name'] in names
-              or re.match(r'^[A-Z]{2} \|', c['name'])]
+    pid = {c['name'].strip(): c.get('epg_id') for c in chans}
     share = collections.defaultdict(set)      # provider guide id -> the different channels that carry it
-    for n, i in wanted:
-        if i:
-            share[i.lower()].add(str(call(n) or norm(n)))
+    for c in chans:
+        if c.get('epg_id'):
+            share[c['epg_id'].lower()].add(str(call(c['name']) or norm(c['name'])))
+    # our guide entries, plus the channels no other source has (no-guide.txt), as (key, channel name, provider id)
+    wanted = [(m['id'], m['name'], pid.get(m['name'])) for m in ours]
+    ids = {m['id'] for m in ours}
+    blank = os.path.join(os.path.dirname(os.path.abspath(mapping)), 'no-guide.txt')
+    if os.path.exists(blank):
+        for n in open(blank, encoding='utf-8').read().split('\n\n', 1)[-1].splitlines():
+            if n.strip() and pid.get(n.strip()) not in ids:
+                wanted.append((None, n.strip(), pid.get(n.strip())))
     index, summary = {}, {}
     for site, urls, agent in sources():
         n_ch = n_pr = 0
@@ -112,14 +118,15 @@ def main(channels, mapping, out):
                             if not ready:
                                 ready = True
                                 pick = collections.defaultdict(list)
-                                for n, i in wanted:
+                                for e, n, i in wanted:
                                     k = call(n)
-                                    cid = bycall.get((k, False)) if k else byname.get((norm(n), west(n)))
+                                    cid = bycall.get((k, False)) if k else byname.get((norm(n), west(n))) if len(norm(n)) >= 2 else None
                                     how = 'name'
-                                    if not cid and site == 'provider' and i and i.lower() in byid and len(share[i.lower()]) == 1:
+                                    if not cid and site == 'provider' and i and i.lower() in byid and len(share[i.lower()]) == 1 \
+                                            and west(n) == west(here[byid[i.lower()]][0]):
                                         cid, how = byid[i.lower()], 'id'  # its own ID, and no other channel uses it
                                     if cid:
-                                        pick[cid].append((n, how))
+                                        pick[cid].append((e, n, how))
                             cid = el.get('channel')
                             if cid in pick:
                                 key = keys.get((part, cid))

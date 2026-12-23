@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 out/
 raw/
+check.json
+prev-guide.xml.gz
+prev-channels.json
+extra/

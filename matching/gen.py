@@ -163,11 +163,21 @@ for tag in epg_tags:
     open(f'{OUT}/sources/epgshare-{tag}.channels.xml', 'w').write('\n'.join(lines) + '\n')
     print('epgshare', tag, len(rows_), 'sources')
 
+# tvpassport.com blocks us for asking too much (Dec 2026), so it is only asked for channels no other site covers:
+# those matched to nothing else, and those that came back empty from every other site (list written by build.py)
+_need = os.path.join(M.HERE, 'need-tvpassport.json')
+_need = set(json.load(open(_need))) if os.path.exists(_need) else set()
+_site = {v['key']: v['site'] for v in src_keys.values()}
+ask = {k for m in mapping.values() if m['id'] in _need or all(_site[x] == 'tvpassport.com' for x in m['src'])
+       for k in m['src'] if _site[k] == 'tvpassport.com'}
+
 groups = {'tvpassport': ['tvpassport.com'], 'ontvtonight': ['ontvtonight.com'], 'other': None}
 for g, sites in groups.items():
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<channels>']
     n = 0
     for v in src_keys.values():
+        if v['site'] == 'tvpassport.com' and v['key'] not in ask:
+            continue
         if (sites and v['site'] in sites) or (not sites and v['site'] not in ('tvpassport.com', 'ontvtonight.com', 'epgshare01.online')):
             lines.append('  <channel site="%s" site_id="%s" lang="%s" xmltv_id="%s">%s</channel>' % (
                 html.escape(v['site']), html.escape(v['site_id']), v['lang'] or 'en', v['key'], html.escape(v['name'])))

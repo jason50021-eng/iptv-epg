@@ -10,9 +10,10 @@ file whose channel ids / display names match the IPTV provider's channels, using
 
 Usage: build.py OUTPUT.xml.gz RAW1.xml [RAW2.xml ...]
 """
-import sys, json, gzip, os, re, datetime, collections
+import sys, json, gzip, os, re, datetime, collections, copy
 import xml.etree.ElementTree as ET
 from xml.sax.saxutils import escape, quoteattr
+import selfcheck as S
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FMT = '%Y%m%d%H%M%S'
@@ -220,42 +221,161 @@ def main(out, raws):
     print(f'ontvtonight time fixes: {sum(1 for h in hours.values() if h)} of {len(hours)} stations moved ('
           + ', '.join(f'{h:+d}h x{list(hours.values()).count(h)}' for h in sorted(set(hours.values()))) + '); '
           + ', '.join(f'{k}: {n}' for k, n in how.items()))
-    used, empty, n_prog = 0, [], 0
-    cutoff = (datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) - datetime.timedelta(hours=3)).strftime(FMT)
+    cutoff = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) - datetime.timedelta(hours=3)
+    check, log = {}, []
+    folder = os.path.dirname(os.path.abspath(raws[0])) if raws else '.'
+
+    # 1. choose the listings of each channel (West feeds built from an East schedule move by m['shift'])
+    def moved(k, shift):
+        out_ = []
+        for el in progs[k]:
+            el = copy.deepcopy(el)
+            if shift:
+                el.set('start', shift_time(el.get('start'), shift))
+                if el.get('stop'):
+                    el.set('stop', shift_time(el.get('stop'), shift))
+            out_.append(el)
+        return out_
+
+    chosen, site_of, blank = {}, {}, []
+    for m in mapping:
+        src = pick_source(m['src'], progs)
+        if src:
+            chosen[m['id']], site_of[m['id']] = moved(src, m.get('shift') or 0), index.get(src, ['?'])[0]
+        else:
+            blank.append(m)
+    # tvpassport only gets asked for channels nothing else covers (matching/gen.py reads this list)
+    need = sorted(m['id'] for m in mapping if not any(progs.get(k) for k in m['src'] if (index.get(k) or [''])[0] != 'tvpassport.com'))
+    json.dump(need, open(os.path.join(HERE, 'matching', 'need-tvpassport.json'), 'w'), indent=0)
+    per_site = collections.Counter(s for m in mapping for s in {index[k][0] for k in m['src'] if progs.get(k) and k in index})
+
+    # 2. every website votes on the listings we chose
+    extras, notes = S.load_extras(folder, load_programmes, {i: S.slots(p) for i, p in chosen.items()})
+    per_site.update({'extra:' + s: 0 for s in ('epgpw', 'openepg', 'provider')})
+    for x in extras.values():
+        per_site.update('extra:' + s for s in x)
+    ballot = {}
+    for m in mapping:
+        if m['id'] not in chosen:
+            continue
+        sh = datetime.timedelta(minutes=m.get('shift') or 0)
+        others = {index[k][0]: {(t, a + sh) for t, a in slots(progs[k])} for k in m['src']
+                  if progs.get(k) and index.get(k, ['?'])[0] != site_of[m['id']]}
+        others.update({s: S.slots(p) for s, p in extras.get(m['id'], {}).items()})
+        ballot[m['id']] = dict(name=m['name'], site=site_of[m['id']], chosen=S.slots(chosen[m['id']]), others=others)
+    count, against, record = S.votes(ballot)
+    by_id = {m['id']: m for m in mapping}
+    if S.AUTO_SWITCH:
+        for i, name, old, pair in against:
+            if pair:
+                better = next((k for k in by_id[i]['src'] if index.get(k, ['?'])[0] in pair and progs.get(k)), None)
+                chosen[i] = moved(better, by_id[i].get('shift') or 0) if better else extras[i][pair[0]]
+                site_of[i] = index[better][0] if better else pair[0]
+
+    # 3. blanks: extra guides, last good guide, East feed, network schedule
+    prev = collections.defaultdict(list)
+    prev_path = os.path.join(HERE, 'prev-guide.xml.gz')
+    if os.path.exists(prev_path):
+        prev = load_programmes([prev_path])
+    entries = list(mapping)
+    for k in extras:                       # channels that had no guide entry at all
+        if k.startswith('name:'):
+            base, n = re.sub(r'[^a-z0-9]+', '-', re.sub(r'^USA\s+', '', k[5:]).lower()).strip('-'), 1
+            while (i := base + ('.jm' if n == 1 else f'-{n}.jm')) in by_id:
+                n += 1
+            m = dict(id=i, name=k[5:], shift=0, src=[], new=k)
+            by_id[i] = m
+            entries.append(m)
+            blank.append(m)
+    filled, live = collections.defaultdict(list), lambda ps: [e for e in ps if e.get('stop') and when(e.get('stop')) > cutoff]
+    east = collections.defaultdict(list)
+    for m in mapping:
+        if m['id'] in chosen and not re.search(r'\bwest\b', m['name'], re.I) and not S.network(m['name']):
+            east[S.brand(m['name'])].append(m['id'])
+    offsets = json.load(open(OFFSETS))
+    zone = {m['id']: S.zone(m['name'], offsets, [index[k][1] for k in m['src'] if k in index]) for m in entries}
+    span = lambda ps: [(when(e.get('start')), when(e.get('stop') or e.get('start')), e) for e in ps]
+    plans = S.master([(S.network(m['name']), zone[m['id']], span(chosen[m['id']])) for m in mapping
+                      if m['id'] in chosen and S.network(m['name']) and zone[m['id']] is not None])
+    for m in list(blank):
+        i, got, how = m['id'], None, None
+        ex = extras.get(m.get('new') or i, {})
+        for s in ('epgpw', 'openepg', 'provider'):
+            if len(live(ex.get(s, []))) >= 3:
+                got, how = [copy.deepcopy(e) for e in ex[s]], s
+                break
+        if not got and len(live(prev.get(i, []))) >= 3 and not i.endswith('.ev'):
+            got, how = live(prev[i]), "last night's guide"
+        if not got and re.search(r'\bwest\b', m['name'], re.I) and east.get(S.brand(m['name'])):
+            got = [copy.deepcopy(e) for e in chosen[east[S.brand(m['name'])][0]]]
+            for e in got:
+                e.set('start', shift_time(e.get('start'), 180))
+                e.set('stop', shift_time(e.get('stop') or e.get('start'), 180))
+            how = 'East feed +3h'
+        plan = plans.get((S.network(m['name']), zone[i]))
+        if not got and plan:
+            got = []
+            now = cutoff + datetime.timedelta(hours=3)
+            for a, b, e in S.from_master(plan, cutoff, now + datetime.timedelta(days=2)):
+                e = copy.deepcopy(e) if e is not None else ET.fromstring('<programme><title lang="en">Local programming</title></programme>')
+                e.set('start', S.stamp(a))
+                e.set('stop', S.stamp(b))
+                got.append(e)
+            how = 'network schedule'
+        if got:
+            chosen[i], site_of[i] = got, how
+            filled[how].append(m['name'])
+            blank.remove(m)
+
+    # 4. tripwires on the finished listings
+    info = {m['id']: (m['name'], S.network(m['name']), zone[m['id']],
+                      [x for x in span(chosen[m['id']]) if x[1] > cutoff]) for m in entries if m['id'] in chosen}
+    tripped = S.tripwires([v for v in info.values() if v[1]])
+
+    # 5. "If this freezes" line
+    twins = collections.defaultdict(list)
+    ch_path = os.path.join(HERE, 'channels.json')
+    if os.path.exists(ch_path):
+        for c in json.load(open(ch_path, encoding='utf-8'))['channels']:
+            if c.get('epg_id') in by_id and c['name'] != by_id[c['epg_id']]['name'] and re.match(r'USA? |[A-Z]{2} \|', c['name']):
+                twins[c['epg_id']].append(c['name'])
+    with_line, total = S.freeze(info, twins)
+
+    # 6. write it
+    used, n_prog = 0, 0
     tmp = out + '.tmp'
     with gzip.open(tmp, 'wt', encoding='utf-8', compresslevel=9) as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="iptv-epg">\n')
-        chosen = []
-        for m in mapping:
-            src = pick_source(m['src'], progs)
-            if not src:
-                empty.append(m['name'])
+        for m in entries:
+            if m['id'] in chosen:
+                f.write(f'  <channel id={quoteattr(m["id"])}><display-name>{escape(m["name"])}</display-name></channel>\n')
+        for m in entries:
+            if m['id'] not in chosen:
                 continue
-            chosen.append((m, src))
-            f.write(f'  <channel id={quoteattr(m["id"])}><display-name>{escape(m["name"])}</display-name></channel>\n')
-        for m, src in chosen:
             used += 1
-            for el in progs[src]:
-                if (el.get('stop') or el.get('start'))[:14] < cutoff:
-                    continue  # already over
+            for a, b, el in info[m['id']][3]:
                 el.set('channel', m['id'])
                 add_artwork(el)
-                start, stop = el.get('start'), el.get('stop')
-                if m.get('shift'):
-                    el.set('start', shift_time(start, m['shift']))
-                    if stop:
-                        el.set('stop', shift_time(stop, m['shift']))
                 el.tail = None
-                f.write('  ' + re.sub(r'>\s*\n\s*<', '><', ET.tostring(el, encoding='unicode')).replace('\n', ' ') + '\n')
-                el.set('start', start)
-                if stop:
-                    el.set('stop', stop)
+                f.write('  ' + re.sub(r'>\s*\n\s*<', '><', ET.tostring(el, encoding='unicode')).replace('\n', '&#10;') + '\n')
                 n_prog += 1
         f.write('</tv>\n')
     os.replace(tmp, out)
-    print(f'guide channels with data: {used}/{len(mapping)}, programmes: {n_prog}')
+
+    print('extra guides: ' + '; '.join(notes or ['none']))
+    print('votes: ' + ', '.join(f'{k}: {n}' for k, n in count.most_common()))
+    print('blanks filled: ' + (', '.join(f'{k}: {len(v)}' for k, v in filled.items()) or 'none'))
+    print(f'"If this freezes" line: {with_line} of {total} programmes')
+    print(f'tripwires: {len(tripped)} stations')
+    print(f'guide channels with data: {used}/{len(entries)}, programmes: {n_prog}')
+    empty = [m['name'] for m in blank]
     print(f'no data today ({len(empty)}): ' + '; '.join(empty[:60]) + (' ...' if len(empty) > 60 else ''))
-    if used < len(mapping) * 0.5:
+    check = dict(votes=dict(count), voted_down=[dict(name=n, site=s, better=list(p)) for _, n, s, p in against if p],
+                 disputed=[f'{n} ({s})' for _, n, s, p in against if not p],
+                 record={k: v for k, v in sorted(record.items())}, filled=dict(filled), tripped=tripped,
+                 sources=dict(per_site), notes=notes, blank=empty)
+    json.dump(check, open(os.path.join(HERE, 'check.json'), 'w', encoding='utf-8'), indent=1)
+    if used < len(entries) * 0.5:
         sys.exit('fewer than half the channels have data; refusing to publish')
 
 
