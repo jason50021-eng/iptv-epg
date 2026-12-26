@@ -1,10 +1,10 @@
-Last run: 2026-12-25 16:03 UTC
-sources with another station's listings, not used: 5 (USA Inwonder (directv.com); USA Kartoon Channel! (epgshare01.online); USA USA Network (Backup) (tvpassport.com); USA USA Network East (tvpassport.com); USA USA Network West (tvpassport.com))
-ontvtonight time fixes: 370 of 858 stations moved (-1h x1, +0h x488, +1h x207, +2h x40, +3h x112, +4h x6, +5h x4); checked: 783, not confirmed: 55, saved: 10, west: 10
-extra guides: epgpw: 1182 channels, clock -8h, agrees with 1033 of 1045; openepg: 1388 channels, clock +0h, agrees with 1138 of 1150; provider: 929 channels, clock +0h, agrees with 687 of 696
-votes: confirmed: 1625, confirmed, one site differs: 138, only one source: 90, voted down: 51, disputed: 36
+Last run: 2026-12-26 15:13 UTC
+sources with another station's listings, not used: 5 (USA Kartoon Channel! (epgshare01.online); USA Scripps News (ontvtonight.com); USA USA Network (Backup) (tvpassport.com); USA USA Network East (tvpassport.com); USA USA Network West (tvpassport.com))
+ontvtonight time fixes: 370 of 857 stations moved (-1h x1, +0h x487, +1h x207, +2h x40, +3h x112, +4h x6, +5h x4); checked: 782, not confirmed: 53, saved: 12, west: 10
+extra guides: epgpw: 1182 channels, clock -8h, agrees with 1052 of 1062; openepg: 1388 channels, clock +0h, agrees with 1093 of 1107; provider: 929 channels, clock +0h, agrees with 601 of 610
+votes: confirmed: 1629, confirmed, one site differs: 129, only one source: 96, voted down: 49, disputed: 37
 blanks filled: openepg: 28, epgpw: 3, provider: 16
-"If this freezes" line: 87659 of 135717 programmes
-tripwires: 81 stations
-guide channels with data: 1987/1997, programmes: 148276
+"If this freezes" line: 90204 of 139291 programmes
+tripwires: 7 stations
+guide channels with data: 1987/1997, programmes: 151465
 no data today (10): US Karaoke (ST); USA Bonappetit; USA Ride TV; USA Root Sports Northwest Plus; USA Spectrum News 1 Kentucky; PA | Jeannette | CW WPCW; USA CW 19 WPCW JEANETTE; USA CW 19 WPCW PITTSBURGH; USA CW19 (WPCW) Pittsburgh; USA (Faith) Hillsong
