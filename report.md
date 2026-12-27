@@ -1,11 +1,15 @@
-# Guide report, 2026-12-27 12:59 UTC
+# Guide report, 2026-12-27 15:45 UTC
 
-US channels (not counting game channels): 2587. With listings tonight: 2343.
-Since last night: 0 lost their listings, 5 gained listings.
+US channels (not counting game channels): 2582. With listings tonight: 2333.
+Since last night: 5 lost their listings, 0 gained listings.
 
-## Lost listings since last night (0)
+## Lost listings since last night (5)
 
-- none
+- PA | Jeannette | CW WPCW
+- USA (Faith) Hillsong
+- USA CW 19 WPCW JEANETTE
+- USA CW 19 WPCW PITTSBURGH
+- USA CW19 (WPCW) Pittsburgh
 
 ## New channels with no listings (0)
 
@@ -23,11 +27,11 @@ Could not be checked: LO | Monroe | ABC 8 KNOE; OK | Ada | ABC KTEN-DT; USA ABC 
 
 Passed. Published.
 
-Votes: confirmed 1631, voted down 52, confirmed, one site differs 130, disputed 32, only one source 95
-Extra guides: epgpw: 1182 channels, clock -8h, agrees with 1038 of 1048; openepg: 1388 channels, clock +0h, agrees with 1075 of 1091; provider: 929 channels, clock +0h, agrees with 623 of 632
-Blanks filled: openepg 28, epgpw 3, provider 21
+Votes: confirmed 1632, voted down 50, confirmed, one site differs 129, disputed 36, only one source 93
+Extra guides: epgpw: 1182 channels, clock -8h, agrees with 1039 of 1049; openepg: 1388 channels, clock +0h, agrees with 1126 of 1142; provider: 929 channels, clock +0h, agrees with 622 of 631
+Blanks filled: openepg 28, epgpw 3, provider 16
 
-Voted down (the other websites agree with each other, not with ours), 52:
+Voted down (the other websites agree with each other, not with ours), 50:
 
 - AL | Dothan | CBS WTVY: using ontvtonight.com, others say epgshare01.online and openepg
 - IL | Decatur | NBC WAND: using ontvtonight.com, others say epgshare01.online and openepg
@@ -65,8 +69,6 @@ Voted down (the other websites agree with each other, not with ours), 52:
 - USA Jewelry Television: using ontvtonight.com, others say epgshare01.online and openepg
 - USA Judge Nosey: using pluto.tv, others say epgshare01.online and openepg
 - USA Kartoon Channel!: using pluto.tv, others say epgpw and openepg
-- USA LOL Network: using epgshare01.online, others say i.mjh.nz and plex.tv
-- USA Latin Atreseries: using epgshare01.online, others say epgpw and openepg
 - USA NBC 17 WAND DECATUR: using ontvtonight.com, others say epgshare01.online and openepg
 - USA NBC 2 WKTV UTICA: using ontvtonight.com, others say epgshare01.online and provider
 - USA NICK MUSIC: using ontvtonight.com, others say epgshare01.online and openepg
@@ -88,6 +90,6 @@ Tripwires, 3:
 - HI | Honolulu | NBC KHNL: NBC Nightly News With Tom Llamas on Sun 1 PM; Meet the Press on Mon 2 AM; NBC Nightly News With Tom Llamas on Mon 2 PM
 - USA NBC 13 KHNL HONOLULU: NBC Nightly News With Tom Llamas on Sun 1 PM; Meet the Press on Mon 2 AM; NBC Nightly News With Tom Llamas on Mon 2 PM
 
-Each website right/wrong: directv.com 240/17, epgpw 1487/35, epgshare01.online 1590/61, i.mjh.nz 83/10, ontvtonight.com 1045/36, openepg 1580/88, plex.tv 35/47, pluto.tv 48/10, provider 1011/106, tvguide.com 73/3, tvinsider.com 90/10, tvpassport.com 39/7, xumo.tv 21/5
+Each website right/wrong: directv.com 241/17, epgpw 1487/35, epgshare01.online 1592/60, i.mjh.nz 82/10, ontvtonight.com 1045/36, openepg 1593/89, plex.tv 35/47, pluto.tv 47/11, provider 1010/106, tvguide.com 75/2, tvinsider.com 88/11, tvpassport.com 39/7, xumo.tv 21/6
 
-Still blank: US Karaoke (ST); USA Bonappetit; USA Ride TV; USA Root Sports Northwest Plus; USA Spectrum News 1 Kentucky
+Still blank: US Karaoke (ST); USA Bonappetit; USA Ride TV; USA Root Sports Northwest Plus; USA Spectrum News 1 Kentucky; PA | Jeannette | CW WPCW; USA CW 19 WPCW JEANETTE; USA CW 19 WPCW PITTSBURGH; USA CW19 (WPCW) Pittsburgh; USA (Faith) Hillsong

@@ -1,10 +1,10 @@
-Last run: 2026-12-27 12:59 UTC
+Last run: 2026-12-27 15:45 UTC
 sources with another station's listings, not used: 5 (USA Kartoon Channel! (epgshare01.online); USA Scripps News (ontvtonight.com); USA USA Network (Backup) (tvpassport.com); USA USA Network East (tvpassport.com); USA USA Network West (tvpassport.com))
 ontvtonight time fixes: 369 of 857 stations moved (-1h x1, +0h x488, +1h x207, +2h x40, +3h x112, +4h x5, +5h x4); checked: 782, not confirmed: 53, saved: 12, west: 10
-extra guides: epgpw: 1182 channels, clock -8h, agrees with 1038 of 1048; openepg: 1388 channels, clock +0h, agrees with 1075 of 1091; provider: 929 channels, clock +0h, agrees with 623 of 632
-votes: confirmed: 1631, confirmed, one site differs: 130, only one source: 95, voted down: 52, disputed: 32
-blanks filled: openepg: 28, epgpw: 3, provider: 21
-"If this freezes" line: 98413 of 149004 programmes
+extra guides: epgpw: 1182 channels, clock -8h, agrees with 1039 of 1049; openepg: 1388 channels, clock +0h, agrees with 1126 of 1142; provider: 929 channels, clock +0h, agrees with 622 of 631
+votes: confirmed: 1632, confirmed, one site differs: 129, only one source: 93, voted down: 50, disputed: 36
+blanks filled: openepg: 28, epgpw: 3, provider: 16
+"If this freezes" line: 94390 of 143069 programmes
 tripwires: 3 stations
-guide channels with data: 1992/1997, programmes: 159827
-no data today (5): US Karaoke (ST); USA Bonappetit; USA Ride TV; USA Root Sports Northwest Plus; USA Spectrum News 1 Kentucky
+guide channels with data: 1987/1997, programmes: 151996
+no data today (10): US Karaoke (ST); USA Bonappetit; USA Ride TV; USA Root Sports Northwest Plus; USA Spectrum News 1 Kentucky; PA | Jeannette | CW WPCW; USA CW 19 WPCW JEANETTE; USA CW 19 WPCW PITTSBURGH; USA CW19 (WPCW) Pittsburgh; USA (Faith) Hillsong
