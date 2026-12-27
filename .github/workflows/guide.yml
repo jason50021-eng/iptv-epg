@@ -52,7 +52,7 @@ jobs:
             curl -sSfL -m 120 -o work/epgshare/$t.txt https://epgshare01.online/epgshare01/epg_ripper_$t.txt \
               || echo "epgshare01 list $t not available"
           done
-          curl -sSfL -o work/channels.csv https://raw.githubusercontent.com/iptv-org/database/master/data/channels.csv
+          curl -sSfL --retry 4 --retry-delay 15 --retry-all-errors -o work/channels.csv https://raw.githubusercontent.com/iptv-org/database/master/data/channels.csv
           python3 matching/match.py && python3 matching/gen.py
           python3 - <<'PY'
           import json, sys

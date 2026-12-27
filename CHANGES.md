@@ -3,6 +3,19 @@
 Each change lists what it does, what we expected, and how to undo it.
 Restore points are git branches; see "Safety and rollback" in CLAUDE.md.
 
+## 2026-12-27 (Sunday check): weekend Good Morning America tripwire, retry on a failed download
+Why: the Christmas build (Dec 25) was held back: 81 "local stations at the wrong time", 79 of them ABC stations whose
+weekend Good Morning America (Sat/Sun morning) was titled plainly "Good Morning America". The tripwire only allowed that
+title on weekdays, so correct listings looked wrong. The Dec 26 match job also failed on a one-off 503 from GitHub while
+downloading iptv-org's channels.csv (the previous matching was kept, as designed).
+What changed:
+- selfcheck.py: a show is fine when any tripwire rule for its title allows the slot; new rule allows Good Morning America
+  on Sat/Sun 5-11 AM local. Weekday limits unchanged (tested: GMA at 2 PM or weekday 11 AM still trips; Monday Night
+  Football on Tuesday still trips). Gate limits not changed.
+- guide.yml: the channels.csv download retries 4 times before failing.
+Expected: no more holds from weekend GMA; nightly tripwire count near 0. Listings themselves unchanged.
+Undo: git revert this commit and rerun the build.
+
 ## 2026-12-22 (9:40 PM CT): self-checking guide, extra sources, "If this freezes" line
 Restore point before this change: `restore-code-2026-12-22-2058` / `restore-guide-2026-12-22-2058`.
 State it holds: whole-guide time fix live, 0 known wrong local stations, 54 matched channels blank. Known good.

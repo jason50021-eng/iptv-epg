@@ -209,6 +209,7 @@ RULES = [
     ('ABC', r'^monday night (football|kickoff)', (0,), None),
     ('NBC', r'^(nbc )?sunday night football|^football night in america', (6,), None),
     ('ABC', r'^good morning america$', WD, (6, 7, 8)),
+    ('ABC', r'^good morning america$', (5, 6), (5, 6, 7, 8, 9, 10, 11)),   # weekend edition, often titled the same
     ('ABC', r'^the view$', WD, (9, 10, 11, 12)),
     ('ABC', r'^jimmy kimmel live', WD, (22, 23, 24)),
     ('ABC', r'^this week with george', (6,), (5, 6, 7, 8, 9, 10, 11)),
@@ -235,15 +236,18 @@ def tripwires(stations):
             if e is None:
                 continue
             t = re.sub(r'\s+new$|^live:?\s*', '', (e.findtext('title') or '').strip(), flags=re.I)
+            loc = a.replace(tzinfo=UTC).astimezone(NY).replace(tzinfo=None) - (z or 0) * H
+            fits = []   # one entry per rule for this show; fine when any of its rules allows the slot
             for n, rx, days, hours in RULES:
                 if n != net or not rx.search(t):
                     continue
-                seen += 1
-                loc = a.replace(tzinfo=UTC).astimezone(NY).replace(tzinfo=None) - (z or 0) * H
                 day, hr = loc.weekday(), loc.hour
                 if hours and hr < 4 and max(hours) >= 23:   # after midnight belongs to the evening before
                     day, hr = (day - 1) % 7, hr + 24
-                if day not in days or (hours and z is not None and hr not in hours):
+                fits.append(day in days and not (hours and z is not None and hr not in hours))
+            if fits:
+                seen += 1
+                if not any(fits):
                     hits.append(f'{t} on {loc:%a} {loc.hour % 12 or 12} {"AM" if loc.hour < 12 else "PM"}')
         # one odd slot can be a real preemption or repeat; a broken station trips on most of its shows
         if hits and (len(hits) >= max(2, .4 * seen) or any(h.lower().startswith('monday night') for h in hits)):
