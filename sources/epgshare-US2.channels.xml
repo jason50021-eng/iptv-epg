@@ -286,21 +286,21 @@
   <channel site="epgshare01.online" site_id="US2#beIN.Sports.USA.HD.us2" lang="en" xmltv_id="S4042">beIN Sports USA HD</channel>
   <channel site="epgshare01.online" site_id="US2#NBA.TV.HD.us2" lang="en" xmltv_id="S4060">NBA TV HD</channel>
   <channel site="epgshare01.online" site_id="US2#MLB.Network.HD.us2" lang="en" xmltv_id="S4065">MLB Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#USA.Network.HD.us2" lang="en" xmltv_id="S4071">USA Network HD</channel>
-  <channel site="epgshare01.online" site_id="US2#WAPA.America.us2" lang="en" xmltv_id="S4074">WAPA America</channel>
-  <channel site="epgshare01.online" site_id="US2#CNN.En.Español.us2" lang="en" xmltv_id="S4076">CNN En Español</channel>
-  <channel site="epgshare01.online" site_id="US2#Atreseries.us2" lang="en" xmltv_id="S4081">Atreseries</channel>
-  <channel site="epgshare01.online" site_id="US2#Bandamax.us2" lang="en" xmltv_id="S4084">Bandamax</channel>
-  <channel site="epgshare01.online" site_id="US2#De.Pelicula.us2" lang="en" xmltv_id="S4087">De Pelicula</channel>
-  <channel site="epgshare01.online" site_id="US2#NTN24.us2" lang="en" xmltv_id="S4094">NTN24</channel>
-  <channel site="epgshare01.online" site_id="US2#Baby.TV.US.us2" lang="en" xmltv_id="S4106">Baby TV US</channel>
-  <channel site="epgshare01.online" site_id="US2#Nat.Geo.Mundo.us2" lang="en" xmltv_id="S4110">Nat Geo Mundo</channel>
-  <channel site="epgshare01.online" site_id="US2#Mexicanal.us2" lang="en" xmltv_id="S4113">Mexicanal</channel>
-  <channel site="epgshare01.online" site_id="US2#Zona.Futbol.us2" lang="en" xmltv_id="S4117">Zona Futbol</channel>
-  <channel site="epgshare01.online" site_id="US2#HITN.us2" lang="en" xmltv_id="S4119">HITN</channel>
-  <channel site="epgshare01.online" site_id="US2#Estrella.TV.us2" lang="en" xmltv_id="S4126">Estrella TV</channel>
-  <channel site="epgshare01.online" site_id="US2#Mega.TV.HD.us2" lang="en" xmltv_id="S4132">Mega TV HD</channel>
-  <channel site="epgshare01.online" site_id="US2#Antena.3.Internacional.us2" lang="en" xmltv_id="S4135">Antena 3 Internacional</channel>
-  <channel site="epgshare01.online" site_id="US2#Cine.Mexicano.US.Feed.us2" lang="en" xmltv_id="S4141">Cine Mexicano US Feed</channel>
-  <channel site="epgshare01.online" site_id="US2#TUDN.us2" lang="en" xmltv_id="S4179">TUDN</channel>
+  <channel site="epgshare01.online" site_id="US2#USA.Network.HD.us2" lang="en" xmltv_id="S4070">USA Network HD</channel>
+  <channel site="epgshare01.online" site_id="US2#WAPA.America.us2" lang="en" xmltv_id="S4073">WAPA America</channel>
+  <channel site="epgshare01.online" site_id="US2#CNN.En.Español.us2" lang="en" xmltv_id="S4075">CNN En Español</channel>
+  <channel site="epgshare01.online" site_id="US2#Atreseries.us2" lang="en" xmltv_id="S4080">Atreseries</channel>
+  <channel site="epgshare01.online" site_id="US2#Bandamax.us2" lang="en" xmltv_id="S4083">Bandamax</channel>
+  <channel site="epgshare01.online" site_id="US2#De.Pelicula.us2" lang="en" xmltv_id="S4086">De Pelicula</channel>
+  <channel site="epgshare01.online" site_id="US2#NTN24.us2" lang="en" xmltv_id="S4093">NTN24</channel>
+  <channel site="epgshare01.online" site_id="US2#Baby.TV.US.us2" lang="en" xmltv_id="S4105">Baby TV US</channel>
+  <channel site="epgshare01.online" site_id="US2#Nat.Geo.Mundo.us2" lang="en" xmltv_id="S4109">Nat Geo Mundo</channel>
+  <channel site="epgshare01.online" site_id="US2#Mexicanal.us2" lang="en" xmltv_id="S4112">Mexicanal</channel>
+  <channel site="epgshare01.online" site_id="US2#Zona.Futbol.us2" lang="en" xmltv_id="S4116">Zona Futbol</channel>
+  <channel site="epgshare01.online" site_id="US2#HITN.us2" lang="en" xmltv_id="S4118">HITN</channel>
+  <channel site="epgshare01.online" site_id="US2#Estrella.TV.us2" lang="en" xmltv_id="S4125">Estrella TV</channel>
+  <channel site="epgshare01.online" site_id="US2#Mega.TV.HD.us2" lang="en" xmltv_id="S4131">Mega TV HD</channel>
+  <channel site="epgshare01.online" site_id="US2#Antena.3.Internacional.us2" lang="en" xmltv_id="S4134">Antena 3 Internacional</channel>
+  <channel site="epgshare01.online" site_id="US2#Cine.Mexicano.US.Feed.us2" lang="en" xmltv_id="S4140">Cine Mexicano US Feed</channel>
+  <channel site="epgshare01.online" site_id="US2#TUDN.us2" lang="en" xmltv_id="S4178">TUDN</channel>
 </channels>
