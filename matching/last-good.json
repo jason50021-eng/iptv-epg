@@ -1,18 +1,18 @@
 {
- "wrong": 3,
- "voted_down": 50,
+ "wrong": 2,
+ "voted_down": 57,
  "sources": {
+  "epgshare01.online": 1701,
   "ontvtonight.com": 1114,
-  "epgshare01.online": 1702,
   "plex.tv": 88,
-  "directv.com": 271,
+  "directv.com": 272,
   "i.mjh.nz": 123,
   "tvpassport.com": 60,
-  "xumo.tv": 30,
   "pluto.tv": 58,
+  "xumo.tv": 30,
   "tvguide.com": 81,
   "tvinsider.com": 102,
-  "extra:epgpw": 1534,
+  "extra:epgpw": 1533,
   "extra:openepg": 1746,
   "extra:provider": 1230
  }
