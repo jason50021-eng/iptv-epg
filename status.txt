@@ -1,10 +1,10 @@
-Last run: 2026-12-28 19:29 UTC
-sources with another station's listings, not used: 5 (USA Kartoon Channel! (epgshare01.online); USA Scripps News (ontvtonight.com); USA USA Network (Backup) (tvpassport.com); USA USA Network East (tvpassport.com); USA USA Network West (tvpassport.com))
-ontvtonight time fixes: 369 of 857 stations moved (-1h x1, +0h x488, +1h x207, +2h x40, +3h x112, +4h x5, +5h x4); checked: 777, not confirmed: 53, saved: 17, west: 10
-extra guides: epgpw: 1181 channels, clock -8h, agrees with 1083 of 1094; openepg: 1388 channels, clock +0h, agrees with 1177 of 1192; provider: 929 channels, clock +0h, agrees with 754 of 762
-votes: confirmed: 1630, confirmed, one site differs: 126, only one source: 94, voted down: 57, disputed: 33
+Last run: 2026-12-29 16:56 UTC
+sources with another station's listings, not used: 10 (USA BYUtv (i.mjh.nz); USA Bein Sports Xtra (i.mjh.nz); USA ION MYSTERY (i.mjh.nz); USA ION Plus* (i.mjh.nz); USA Kartoon Channel! (epgshare01.online); USA Scripps News (ontvtonight.com); USA The Asylum (i.mjh.nz); USA USA Network (Backup) (tvpassport.com); USA USA Network East (tvpassport.com); USA USA Network West (tvpassport.com))
+ontvtonight time fixes: 369 of 857 stations moved (-1h x1, +0h x488, +1h x207, +2h x40, +3h x112, +4h x5, +5h x4); checked: 776, not confirmed: 53, west: 10, saved: 18
+extra guides: epgpw: 1181 channels, clock -8h, agrees with 1079 of 1093; openepg: 1388 channels, clock +0h, agrees with 1172 of 1186; provider: 929 channels, clock +0h, agrees with 741 of 750
+votes: confirmed: 1630, confirmed, one site differs: 125, only one source: 90, voted down: 56, disputed: 39
 blanks filled: openepg: 27, epgpw: 3, provider: 16
-"If this freezes" line: 98110 of 143271 programmes
-tripwires: 2 stations
-guide channels with data: 1986/1996, programmes: 149990
+"If this freezes" line: 100760 of 146814 programmes
+tripwires: 0 stations
+guide channels with data: 1986/1996, programmes: 153900
 no data today (10): US Karaoke (ST); USA Bonappetit; USA Ride TV; USA Root Sports Northwest Plus; USA Spectrum News 1 Kentucky; PA | Jeannette | CW WPCW; USA CW 19 WPCW JEANETTE; USA CW 19 WPCW PITTSBURGH; USA CW19 (WPCW) Pittsburgh; USA (Faith) Hillsong
