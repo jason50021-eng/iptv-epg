@@ -1,10 +1,10 @@
-Last run: 2026-12-30 16:32 UTC
-sources with another station's listings, not used: 8 (USA BYUtv (i.mjh.nz); USA Bein Sports Xtra (i.mjh.nz); USA ION MYSTERY (i.mjh.nz); USA Kartoon Channel! (epgshare01.online); USA The Asylum (i.mjh.nz); USA USA Network (Backup) (tvpassport.com); USA USA Network East (tvpassport.com); USA USA Network West (tvpassport.com))
-ontvtonight time fixes: 369 of 858 stations moved (-1h x1, +0h x489, +1h x207, +2h x40, +3h x112, +4h x5, +5h x4); checked: 775, not confirmed: 54, west: 10, saved: 19
-extra guides: epgpw: 1181 channels, clock -8h, agrees with 1075 of 1086; openepg: 1388 channels, clock +0h, agrees with 1161 of 1175; provider: 891 channels, clock +0h, agrees with 718 of 728
-votes: confirmed: 1637, confirmed, one site differs: 122, only one source: 91, voted down: 57, disputed: 33
+Last run: 2026-12-31 16:50 UTC
+sources with another station's listings, not used: 8 (USA BYUtv (i.mjh.nz); USA Bein Sports Xtra (i.mjh.nz); USA ION MYSTERY (i.mjh.nz); USA Kartoon Channel! (epgshare01.online); USA Scripps News (ontvtonight.com); USA USA Network (Backup) (tvpassport.com); USA USA Network East (tvpassport.com); USA USA Network West (tvpassport.com))
+ontvtonight time fixes: 369 of 857 stations moved (-1h x1, +0h x488, +1h x207, +2h x40, +3h x112, +4h x5, +5h x4); checked: 775, not confirmed: 52, west: 10, saved: 20
+extra guides: epgpw: 1181 channels, clock -8h, agrees with 1049 of 1060; openepg: 1388 channels, clock +0h, agrees with 1142 of 1155; provider: 891 channels, clock +0h, agrees with 698 of 708
+votes: confirmed: 1625, confirmed, one site differs: 132, only one source: 91, voted down: 57, disputed: 35
 blanks filled: openepg: 27, epgpw: 3, provider: 16
-"If this freezes" line: 98475 of 145021 programmes
-tripwires: 0 stations
-guide channels with data: 1986/1991, programmes: 151811
+"If this freezes" line: 91635 of 137966 programmes
+tripwires: 9 stations
+guide channels with data: 1986/1991, programmes: 147023
 no data today (5): US Karaoke (ST); USA Bonappetit; USA Ride TV; USA Root Sports Northwest Plus; USA Spectrum News 1 Kentucky
